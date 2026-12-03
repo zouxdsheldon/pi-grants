@@ -1,291 +1,291 @@
 {
- "updated": "2026-12-02 08:44",
+ "updated": "2026-12-03 13:19",
  "log": [
   {
    "source": "pubmed",
    "direction": "tdmd",
    "n": 22,
-   "seconds": 1.09,
+   "seconds": 0.75,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tdmd",
    "n": 14,
-   "seconds": 1.25,
+   "seconds": 32.54,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tdmd",
    "n": 5,
-   "seconds": 0.59,
+   "seconds": 0.42,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tdmd",
    "n": 0,
-   "seconds": 5.33,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.94,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "tdmd",
    "n": 100,
-   "seconds": 4.65,
+   "seconds": 2.11,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "ampk",
-   "n": 97,
-   "seconds": 1.78,
+   "n": 98,
+   "seconds": 1.58,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "ampk",
-   "n": 88,
-   "seconds": 14.23,
+   "n": 89,
+   "seconds": 38.45,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "ampk",
    "n": 5,
-   "seconds": 1.43,
+   "seconds": 10.52,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "ampk",
    "n": 0,
-   "seconds": 5.26,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.66,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "ampk",
    "n": 100,
-   "seconds": 4.26,
+   "seconds": 1.93,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "biogenesis",
    "n": 150,
-   "seconds": 2.02,
+   "seconds": 3.63,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "biogenesis",
    "n": 144,
-   "seconds": 80.48,
+   "seconds": 101.6,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "biogenesis",
    "n": 25,
-   "seconds": 32.47,
+   "seconds": 47.71,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "biogenesis",
    "n": 0,
-   "seconds": 5.34,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.79,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "biogenesis",
    "n": 100,
-   "seconds": 2.3,
+   "seconds": 1.31,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tut",
    "n": 29,
-   "seconds": 1.11,
+   "seconds": 0.81,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tut",
    "n": 24,
-   "seconds": 37.49,
+   "seconds": 8.53,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tut",
    "n": 9,
-   "seconds": 10.25,
+   "seconds": 26.92,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tut",
    "n": 0,
-   "seconds": 5.28,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.81,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "tut",
    "n": 100,
-   "seconds": 2.72,
+   "seconds": 0.83,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "mir29fib",
    "n": 33,
-   "seconds": 2.1,
+   "seconds": 0.89,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "mir29fib",
-   "n": 0,
-   "seconds": 43.95,
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+   "n": 26,
+   "seconds": 10.62,
+   "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "mir29fib",
    "n": 3,
-   "seconds": 11.54,
+   "seconds": 13.35,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "mir29fib",
    "n": 0,
-   "seconds": 5.33,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.72,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "mir29fib",
    "n": 100,
-   "seconds": 2.43,
+   "seconds": 1.21,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "metab",
    "n": 150,
-   "seconds": 1.9,
+   "seconds": 1.74,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "metab",
    "n": 200,
-   "seconds": 44.14,
+   "seconds": 61.6,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "metab",
    "n": 19,
-   "seconds": 10.21,
+   "seconds": 5.47,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "metab",
    "n": 0,
-   "seconds": 5.26,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.7,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "metab",
    "n": 100,
-   "seconds": 2.96,
+   "seconds": 1.02,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "models",
    "n": 150,
-   "seconds": 2.3,
+   "seconds": 2.19,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "models",
    "n": 27,
-   "seconds": 23.3,
+   "seconds": 10.97,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "models",
    "n": 7,
-   "seconds": 21.97,
+   "seconds": 44.67,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "models",
    "n": 0,
-   "seconds": 5.27,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "seconds": 3.94,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "models",
    "n": 100,
-   "seconds": 3.19,
+   "seconds": 0.64,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tools",
    "n": 36,
-   "seconds": 1.35,
+   "seconds": 0.99,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tools",
    "n": 22,
-   "seconds": 12.4,
+   "seconds": 53.57,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tools",
    "n": 1,
-   "seconds": 32.08,
+   "seconds": 9.97,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tools",
-   "n": 0,
-   "seconds": 5.26,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "n": 1,
+   "seconds": 6.15,
+   "error": null
   },
   {
    "source": "crossref",
    "direction": "tools",
    "n": 100,
-   "seconds": 3.22,
+   "seconds": 1.73,
    "error": null
   },
   {
    "source": "biorxiv",
    "direction": "scan1800+cut",
-   "n": 460,
-   "seconds": 180.73,
+   "n": 456,
+   "seconds": 88.39,
    "error": null
   }
  ]
