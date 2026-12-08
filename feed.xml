@@ -4,7 +4,7 @@
   <link>https://zouxdsheldon.github.io/pi-grants/digest.html</link>
   <description>按 data/interests.json 里配置的研究方向 × 六个数据源,每日自动抓取、去重、透明打分,并标注 Hotspot / Gap / Question。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 08 Dec 2026 01:19:25 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 23:02:58 +0000</lastBuildDate>
   <generator>scripts/build_digest.py</generator>
   <item>
     <title>[近 7 天新发] Metabolic memory and energy metabolism reprogramming in the pathogenesis of diabetic kidney disease.</title>
@@ -21,6 +21,14 @@
     <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
     <description>相关性 0.84 · high · miR-29 / 纤维化与器官重塑 | American journal of physiology. Endocrinology and metabolism · 2027-01-02 | 🕳️ Gap 原句:“We further examine miR-29a as a mediator of interorgan communication through extracellular vesicles, its responsiveness to exercise, and its emerging value as a biomarker and therapeutic target, while also highlighting unresolved contradictions and translational hurdles.”</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Agonist-Specific Modulation of MyD88 Interactions Governs the Temporal Dynamics of Immune Responses.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/43124223/</link>
+    <guid isPermaLink="false">10.1021/acs.jproteome.6c00480</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+    <category>miRNA 生物发生核心机器</category>
+    <description>相关性 0.76 · high · miRNA 生物发生核心机器 | Journal of proteome research · 2026-12-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Cellular Senescence in Diabetic Cardiomyopathy: Mechanistic Insights and Therapeutic Perspectives.</title>
@@ -151,6 +159,14 @@
     <description>相关性 0.41 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetic medicine : a journal of the British Diabetic Association · 2026-12-25</description>
   </item>
   <item>
+    <title>[近 7 天新发] Sodium alginate modulates lactate metabolism to improve glucose homeostasis, muscle nutritional properties and volatile flavor in high-carbohydrate-fed Micropterus salmoides</title>
+    <link>https://doi.org/10.1016/j.aquaculture.2026.744775</link>
+    <guid isPermaLink="false">10.1016/j.aquaculture.2026.744775</guid>
+    <pubDate>Mon, 01 Mar 2027 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.40 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Aquaculture · 2027-03-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
     <title>[近 7 天新发] Association of circulating miR-210 with post-stroke seizures and clinical outcome: A preliminary study.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/42774962/</link>
     <guid isPermaLink="false">10.1016/j.ibneur.2026.09.008</guid>
@@ -165,14 +181,6 @@
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
     <description>相关性 0.37 · medium · miR-29 / 纤维化与器官重塑 | Developmental Biology · 2026-12-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] Segmented poly(A) tails with microRNA target sites confer tissue-specific regulation for mRNA therapeutics</title>
-    <link>https://doi.org/10.1016/j.omtn.2026.103094</link>
-    <guid isPermaLink="false">10.1016/j.omtn.2026.103094</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-    <category>TUT4/7 尿苷化与 miRNA/mRNA 命运</category>
-    <description>相关性 0.37 · medium · TUT4/7 尿苷化与 miRNA/mRNA 命运 | Molecular Therapy Nucleic Acids · 2026-12-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] TNF-α, fasting insulin, and microRNA-192 as biomarkers of disease severity and complications in pediatric type 1 diabetes mellitus.</title>
@@ -215,20 +223,12 @@
     <description>相关性 0.34 · medium · 类器官 / 碱基与先导编辑工具 | Biosensors and Bioelectronics · 2027-01-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Near‐Infrared Induced Delivery of Combinatorial microRNA From Nanoparticles for Prostate Cancer Treatment</title>
-    <link>https://doi.org/10.1002/jbm.b.70201</link>
-    <guid isPermaLink="false">10.1002/jbm.b.70201</guid>
+    <title>[近 7 天新发] Yangjing capsule promotes testosterone synthesis by reducing apoptosis and regulating the long non-coding ribonucleic acid H19/microRNA let-7b/steroidogenesis acute regulatory protein pathway in vivo and in vitro</title>
+    <link>https://doi.org/10.1093/jpp/rgag161</link>
+    <guid isPermaLink="false">10.1093/jpp/rgag161</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.34 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Journal of Biomedical Materials Research Part B: Applied Biomaterials · 2026-12-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] ERA26-RES-1361 Identification of urinary microRNA biomarkers of post-nephrectomy adaptation in living kidney donors</title>
-    <link>https://doi.org/10.1093/ndt/gfag160.1112</link>
-    <guid isPermaLink="false">10.1093/ndt/gfag160.1112</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.34 · medium · miR-29 / 纤维化与器官重塑 | Nephrology Dialysis Transplantation · 2026-12-01 | 被引 0(0.0/月) | 🕳️ Gap 原句:“This loss induces hyperfiltration and other adaptive responses in the nephrons of the remaining donor kidney, but the mechanisms underlying these responses are currently not well understood.”</description>
+    <category>miRNA 生物发生核心机器</category>
+    <description>相关性 0.34 · medium · miRNA 生物发生核心机器 | Journal of Pharmacy and Pharmacology · 2026-12-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Hepatic microRNA expression profiling in rainbow trout (Oncorhynchus mykiss) fed an insect meal–based diet and implications for the regulation of lipid metabolism and detoxification pathways</title>
@@ -253,6 +253,14 @@
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
     <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
     <description>相关性 0.33 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Journal of Pharmaceutical Sciences · 2026-12-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Associations of the total cholesterol–high-density lipoprotein cholesterol–glucose index and triglyceride–total cholesterol–body weight index with depressive symptoms: A study based on the NHANES database</title>
+    <link>https://doi.org/10.1016/j.psychres.2026.117656</link>
+    <guid isPermaLink="false">10.1016/j.psychres.2026.117656</guid>
+    <pubDate>Mon, 01 Feb 2027 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.33 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Psychiatry Research · 2027-02-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] A paper-based extraction and SiNW-FET sensing workflow for intracellular microRNA detection</title>
@@ -319,14 +327,6 @@
     <description>相关性 0.30 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Genes &amp;amp; Diseases · 2027-02-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Quantitative detection of the diabetic retinopathy-associated microRNA-1281 via a CRISPR/Cas12a-RCA ratiometric sensing platform</title>
-    <link>https://doi.org/10.1016/j.talanta.2026.130655</link>
-    <guid isPermaLink="false">10.1016/j.talanta.2026.130655</guid>
-    <pubDate>Mon, 01 Mar 2027 08:00:00 +0000</pubDate>
-    <category>类器官 / 碱基与先导编辑工具</category>
-    <description>相关性 0.28 · medium · 类器官 / 碱基与先导编辑工具 | Talanta · 2027-03-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
     <title>[🔥 Hotspot] Beta cell microRNAs function as molecular hubs of type 1 diabetes pathogenesis and as biomarkers of diabetes risk.</title>
     <link>https://europepmc.org/articles/PMC13236762</link>
     <guid isPermaLink="false">10.1007/s00125-026-06720-7</guid>
@@ -348,7 +348,7 @@
     <guid isPermaLink="false">10.3389/fphys.2026.1747053</guid>
     <pubDate>Thu, 19 Feb 2026 08:00:00 +0000</pubDate>
     <category>AMPK / 能量应激与代谢记忆</category>
-    <description>相关性 0.53 · medium · AMPK / 能量应激与代谢记忆 | Frontiers in physiology · 2026-02-19 | 被引 10(1.042/月)</description>
+    <description>相关性 0.54 · medium · AMPK / 能量应激与代谢记忆 | Frontiers in physiology · 2026-02-19 | 被引 10(1.042/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Investigating the Role of microRNA in Host-Influenza A and Other Respiratory RNA Virus Interactions.</title>
@@ -391,7 +391,7 @@
     <description>相关性 0.31 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Proceedings of the National Academy of Sciences of the United States of America · 2026-10-20 | 被引 2(1.242/月)</description>
   </item>
   <item>
-    <title>[🕳️ Gap] Triggers hairy and Cyrano for the Target-Directed miRNA Degradation Are Ineffective at Inducing miR-7 Degradation in Drosophila OSC and S2 Cell Lines.</title>
+    <title>[🕳️ Gap] Triggers &amp;lt;i&amp;gt;hairy&amp;lt;/i&amp;gt; and &amp;lt;i&amp;gt;Cyrano&amp;lt;/i&amp;gt; for the Target-Directed miRNA Degradation Are Ineffective at Inducing miR-7 Degradation in &amp;lt;i&amp;gt;Drosophila&amp;lt;/i&amp;gt; OSC and S2 Cell Lines.</title>
     <link>https://europepmc.org/article/MED/43144903</link>
     <guid isPermaLink="false">10.1134/s000629792660136x</guid>
     <pubDate>Sun, 01 Nov 2026 08:00:00 +0000</pubDate>
