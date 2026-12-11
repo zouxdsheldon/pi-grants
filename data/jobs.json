@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-10",
- "updated_utc": "2026-12-10T01:19:48.458805Z",
- "count": 686,
- "n_faculty": 433,
- "n_postdoc": 253,
+ "updated": "2026-12-11",
+ "updated_utc": "2026-12-11T04:15:30.046110Z",
+ "count": 705,
+ "n_faculty": 435,
+ "n_postdoc": 270,
  "source": "jobRxiv + jobs.ac.uk + Nature Careers + Science Careers — screened for life-sciences faculty/PI + postdoc",
- "n_jobrxiv": 324,
- "n_uk": 33,
+ "n_jobrxiv": 336,
+ "n_uk": 35,
  "by_src": {
-  "jobRxiv": 324,
-  "jobs.ac.uk": 33,
-  "Nature Careers": 226,
-  "Science Careers": 103
+  "jobRxiv": 336,
+  "jobs.ac.uk": 35,
+  "Nature Careers": 230,
+  "Science Careers": 104
  },
  "jobs": [
   {
@@ -261,24 +261,6 @@
    "score": 3,
    "hits": [
     "rna",
-    "biomedic"
-   ],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Joint Associate Professor Positions in Biochemistry & Molecular Biology and Biomedical Engineering",
-   "company": "University of Georgia",
-   "location": "Athens, Georgia",
-   "region": "🇪🇺 欧洲",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866598/joint-associate-professor-positions-in-biochemistry-and-molecular-biology-and-biomedical-engineering/",
-   "desc": "Commensurate with experience",
-   "score": 3,
-   "hits": [
-    "molecular biology",
-    "biochem",
     "biomedic"
    ],
    "src": "Nature Careers"
@@ -1012,23 +994,6 @@
    "hits": [
     "immunolog",
     "microbiolog"
-   ],
-   "src": "Science Careers"
-  },
-  {
-   "title": "Chilcott Professor, Biochemistry and Cell Biology at Dartmouth, Tenure Track",
-   "company": "Dartmouth College - BCB",
-   "location": "",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "Fri, 11 Sep 2026 15:32:00 -0500",
-   "url": "https://jobs.sciencecareers.org/job/680103/chilcott-professor-biochemistry-and-cell-biology-at-dartmouth-tenure-track/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "desc": "A highly competitive recruitment package will be provided, including sustained resources and access to state-of-the-art research facilities: Dartmouth College - BCB: Chilcott Professor in Biochemistry and Cell Biology, Geisel School of Medicine at Dartmouth, Tenure Track Scenic New England setting with a vibrant community, excellent schools and nearby major cities.",
-   "score": 2,
-   "hits": [
-    "biochem",
-    "cell biology"
    ],
    "src": "Science Careers"
   },
@@ -2068,34 +2033,18 @@
    "src": "Nature Careers"
   },
   {
-   "title": "Faculty - Clinical Cancer Research",
-   "company": "Virginia Tech",
-   "location": "Roanoke, Virginia",
+   "title": "Assistant/Associate Professor Tenure Track",
+   "company": "UM Miller School of Medicine Department of Molecular & Cellular Pharmacology",
+   "location": "Miami, Florida",
    "region": "🇺🇸 美国",
    "type": "Academic post",
    "level": "faculty",
    "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12867444/faculty-clinical-cancer-research/",
-   "desc": "competitive",
+   "url": "https://www.nature.com/naturecareers/job/12867659/assistant-associate-professor-tenure-track/",
+   "desc": "Competitive and commensurate with experience",
    "score": 1,
    "hits": [
-    "cancer"
-   ],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemistry",
-   "company": "Nowa Kommunikation",
-   "location": "Uppsala (Stad) (SE)",
-   "region": "🇪🇺 欧洲",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/",
-   "desc": "Individual salary setting",
-   "score": 1,
-   "hits": [
-    "biochem"
+    "pharmacolog"
    ],
    "src": "Nature Careers"
   },
@@ -2144,6 +2093,22 @@
    "score": 1,
    "hits": [
     "physiolog"
+   ],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Open Rank Professor of Pharmacology, Tenured/Tenure-Track-UVA School of Medicine",
+   "company": "University of Virginia - Pharmacology",
+   "location": "Charlottesville, Virginia",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12864700/open-rank-professor-of-pharmacology-tenured-tenure-track-uva-school-of-medicine/",
+   "desc": "Competitive salary, space, and start-up packages will be provided",
+   "score": 1,
+   "hits": [
+    "pharmacolog"
    ],
    "src": "Nature Careers"
   },
@@ -2228,6 +2193,22 @@
    "src": "Nature Careers"
   },
   {
+   "title": "W3 professorship in Molecular Virology (with leadership responsibility)",
+   "company": "Universitätsklinikum Münster",
+   "location": "Münster, Nordrhein-Westfalen (DE)",
+   "region": "🇪🇺 欧洲",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867649/w3-professorship-in-molecular-virology-with-leadership-responsibility-/",
+   "desc": "Besoldungsgruppe: W3",
+   "score": 1,
+   "hits": [
+    "virolog"
+   ],
+   "src": "Nature Careers"
+  },
+  {
    "title": "Full Professor of Membrane Biochemistry (salary group W3)",
    "company": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
    "location": "91058, Erlangen-Süd (DE)",
@@ -2272,22 +2253,6 @@
    "score": 1,
    "hits": [
     "cancer"
-   ],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Open Rank Professor of Pharmacology, Tenured/Tenure-Track-UVA School of Medicine",
-   "company": "University of Virginia - Pharmacology",
-   "location": "Charlottesville, Virginia",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12864700/open-rank-professor-of-pharmacology-tenured-tenure-track-uva-school-of-medicine/",
-   "desc": "Competitive salary, space, and start-up packages will be provided",
-   "score": 1,
-   "hits": [
-    "pharmacolog"
    ],
    "src": "Nature Careers"
   },
@@ -2660,22 +2625,6 @@
    "src": "Science Careers"
   },
   {
-   "title": "Assistant or Associate Professor of Practice, Biochemistry (Career Track Appointment)",
-   "company": "University of Arizona, Chemistry & Biochemistry Department",
-   "location": "",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "Mon, 09 Nov 2026 16:10:00 -0500",
-   "url": "https://jobs.sciencecareers.org/job/681184/assistant-or-associate-professor-of-practice-biochemistry-career-track-appointment-/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "desc": "Rank and salary commensurate with qualifications and experience.: University of Arizona, Chemistry & Biochemistry Department: Assistant or Associate Professor of Practice (Career Track Appointment) teaching biochemistry and developing curriculum. Tucson, Arizona",
-   "score": 1,
-   "hits": [
-    "biochem"
-   ],
-   "src": "Science Careers"
-  },
-  {
    "title": "Innovation Specialist at Faculty of Natural Sciences, Aarhus University",
    "company": "Aarhus University",
    "location": "Denmark",
@@ -2858,20 +2807,6 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Academic Hospital Medicine Faculty",
-   "company": "UCSF",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "Full-time",
-   "level": "faculty",
-   "date": "Sat, 29 Aug 2026 09:22:16 +0000",
-   "url": "https://jobrxiv.org/job/academic-hospital-medicine-faculty/",
-   "desc": "Academic Hospital Medicine Faculty The UCSF Division of Hospital Medicine at Zuckerberg San Francisco General Hospital (ZSFG) invites outstanding hospital medicine physicians to join our faculty. We seek clinically excellent...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
    "title": "Faculty Positions – Master of Science in Regulatory Science and Digital Innovation (RSDI)",
    "company": "UCSF",
    "location": "United States (US)",
@@ -2881,6 +2816,20 @@
    "date": "Sat, 29 Aug 2026 09:22:16 +0000",
    "url": "https://jobrxiv.org/job/faculty-positions-master-of-science-in-regulatory-science-and-digital-innovation-rsdi/",
    "desc": "Faculty Positions – Master of Science in Regulatory Science and Digital Innovation (RSDI) Department of Bioengineering and Therapeutic Sciences School of Pharmacy University of California, San Francisco The Department of...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Academic Hospital Medicine Faculty",
+   "company": "UCSF",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "faculty",
+   "date": "Sat, 29 Aug 2026 09:22:16 +0000",
+   "url": "https://jobrxiv.org/job/academic-hospital-medicine-faculty/",
+   "desc": "Academic Hospital Medicine Faculty The UCSF Division of Hospital Medicine at Zuckerberg San Francisco General Hospital (ZSFG) invites outstanding hospital medicine physicians to join our faculty. We seek clinically excellent...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -3054,6 +3003,34 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Faculty Proton Medical Physicist",
+   "company": "Johns Hopkins University",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "faculty",
+   "date": "Wed, 11 Feb 2026 11:20:05 +0000",
+   "url": "https://jobrxiv.org/job/faculty-proton-medical-physicist/",
+   "desc": "Faculty Proton Medical Physicist The Department of Radiation Oncology and Molecular Sciences at Johns Hopkins University is seeking highly motivated faculty at Assistant or Associate Professor level to provide specialized...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Faculty in Experimental Quantum Science",
+   "company": "Johns Hopkins University",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "faculty",
+   "date": "Wed, 11 Feb 2026 11:20:05 +0000",
+   "url": "https://jobrxiv.org/job/faculty-in-experimental-quantum-science/",
+   "desc": "Faculty In Experimental Quantum Science The Department of Physics and Astronomy of the Johns Hopkins University invites applications for a faculty appointment as assistant professor in experimental quantum science. The...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Faculty Medical Physicist",
    "company": "Johns Hopkins University",
    "location": "United States (US)",
@@ -3208,34 +3185,6 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Faculty Proton Medical Physicist",
-   "company": "Johns Hopkins University",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "Full-time",
-   "level": "faculty",
-   "date": "Wed, 11 Feb 2026 11:20:05 +0000",
-   "url": "https://jobrxiv.org/job/faculty-proton-medical-physicist/",
-   "desc": "Faculty Proton Medical Physicist The Department of Radiation Oncology and Molecular Sciences at Johns Hopkins University is seeking highly motivated faculty at Assistant or Associate Professor level to provide specialized...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Faculty in Experimental Quantum Science",
-   "company": "Johns Hopkins University",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "Full-time",
-   "level": "faculty",
-   "date": "Wed, 11 Feb 2026 11:20:05 +0000",
-   "url": "https://jobrxiv.org/job/faculty-in-experimental-quantum-science/",
-   "desc": "Faculty In Experimental Quantum Science The Department of Physics and Astronomy of the Johns Hopkins University invites applications for a faculty appointment as assistant professor in experimental quantum science. The...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
    "title": "UCSF Fresno & Inspire Health – Hospice & Palliative Medicine Faculty Position",
    "company": "UCSF",
    "location": "United States (US)",
@@ -3306,6 +3255,20 @@
    "src": "jobRxiv"
   },
   {
+   "title": "SF VA Medical Center Hospital Medicine Faculty",
+   "company": "UCSF",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "",
+   "level": "faculty",
+   "date": "Fri, 22 Aug 2025 04:00:00 +0000",
+   "url": "https://jobrxiv.org/job/sf-va-medical-center-hospital-medicine-faculty/",
+   "desc": "SF VA Medical Center Hospital Medicine Faculty Job #JPF05745 Medicine / SCHOOL OF MEDICINE / UC San Francisco Application Window Open date: August 22, 2025 Most recent review date: Monday,...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "SFVAHCS – Renal Section Faculty",
    "company": "UCSF",
    "location": "United States (US)",
@@ -3320,15 +3283,15 @@
    "src": "jobRxiv"
   },
   {
-   "title": "SF VA Medical Center Hospital Medicine Faculty",
-   "company": "UCSF",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "",
+   "title": "Visiting Professor",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
    "level": "faculty",
-   "date": "Fri, 22 Aug 2025 04:00:00 +0000",
-   "url": "https://jobrxiv.org/job/sf-va-medical-center-hospital-medicine-faculty/",
-   "desc": "SF VA Medical Center Hospital Medicine Faculty Job #JPF05745 Medicine / SCHOOL OF MEDICINE / UC San Francisco Application Window Open date: August 22, 2025 Most recent review date: Monday,...",
+   "date": "Thu, 10 Dec 2026 00:00:10 +0000",
+   "url": "https://jobrxiv.org/job/visiting-professor-16/",
+   "desc": "Visiting Professor NTU Singapore is in one of the world&apos;s most rapidly growing countries. As a beautiful and vibrant nation in Southeast Asia, Singapore attracts top talent from around the...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -3782,6 +3745,20 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Assistant Professor of Teaching Position in Electrical and Computer Engineering",
+   "company": "UCLA",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "faculty",
+   "date": "Tue, 10 Nov 2026 16:32:59 +0000",
+   "url": "https://jobrxiv.org/job/assistant-professor-of-teaching-position-in-electrical-and-computer-engineering/",
+   "desc": "Assistant Professor of Teaching Position in Electrical and Computer Engineering The Electrical and Computer Engineering (ECE) Department at the UCLA Samueli School of Engineering invites applications for an Assistant Professor...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Assistant Professor of Teaching Position in Chemical & Biomolecular Engineering",
    "company": "UCLA",
    "location": "United States (US)",
@@ -3805,20 +3782,6 @@
    "date": "Tue, 10 Nov 2026 16:32:59 +0000",
    "url": "https://jobrxiv.org/job/multiple-tenure-track-assistant-professor-positions-in-computer-science/",
    "desc": "Multiple Tenure-track Assistant Professor Positions in Computer Science Position title: Tenure-track Assistant Professor Salary range: The posted UC salary scales set the minimum pay determined by rank and/or step at...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Assistant Professor of Teaching Position in Electrical and Computer Engineering",
-   "company": "UCLA",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "Full-time",
-   "level": "faculty",
-   "date": "Tue, 10 Nov 2026 16:32:59 +0000",
-   "url": "https://jobrxiv.org/job/assistant-professor-of-teaching-position-in-electrical-and-computer-engineering/",
-   "desc": "Assistant Professor of Teaching Position in Electrical and Computer Engineering The Electrical and Computer Engineering (ECE) Department at the UCLA Samueli School of Engineering invites applications for an Assistant Professor...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -4286,15 +4249,15 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Associate Professor of Computer Science",
-   "company": "University of Oxford",
-   "location": "United Kingdom (UK)",
-   "region": "🇬🇧 英国",
+   "title": "Seeking a Unit Leader (Principal investigator / Fixed-term) (26-1963)",
+   "company": "RIKEN",
+   "location": "Japan",
+   "region": "🇯🇵 日本",
    "type": "Full-time",
    "level": "faculty",
-   "date": "Tue, 01 Sep 2026 13:08:50 +0000",
-   "url": "https://jobrxiv.org/job/associate-professor-of-computer-science/",
-   "desc": "Associate Professor of Computer Science As part of our expansion, the Department of Computer Science at the University of Oxford is seeking to appoint two full-time Associate Professors or Professors...",
+   "date": "Tue, 17 Nov 2026 06:10:32 +0000",
+   "url": "https://jobrxiv.org/job/seeking-a-unit-leader-principal-investigator-fixed-term-26-1963/",
+   "desc": "Unit Leader (Principal Investigator / Fixed-Term) Engages in the development and application of a drug discovery DX platform, serving as the foundation for AI and simulation technologies to accelerate drug...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -4566,6 +4529,20 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Lecturer in Health Science",
+   "company": "Australian National University",
+   "location": "Australia",
+   "region": "🇦🇺 澳新",
+   "type": "Part-time",
+   "level": "faculty",
+   "date": "Wed, 09 Dec 2026 20:57:05 +0000",
+   "url": "https://jobrxiv.org/job/lecturer-in-health-science/",
+   "desc": "Lecturer in Health Science Canberra / ACT, Australia, 2601 Fixed Term Closing at: Jan 5 2027 &#8211; 23:55 AEDT Position Description Classification: Academic Level B Salary package: $124,638 &#8211; $141,317...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Assistant Professor in Pediatric Neurology",
    "company": "Johns Hopkins University",
    "location": "United States (US)",
@@ -4743,6 +4720,20 @@
    "date": "closes 04 Jan",
    "url": "https://www.jobs.ac.uk/job/DTV244/associate-lecturer",
    "desc": "Department of Chemistry",
+   "score": 0,
+   "hits": [],
+   "src": "jobs.ac.uk"
+  },
+  {
+   "title": "Lecturer (B) in Bio-organic Chemistry",
+   "company": "University of Galway",
+   "location": "Galway",
+   "region": "🌍 其它/国际",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "closes 21 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTX651/lecturer-b-in-bio-organic-chemistry",
+   "desc": "",
    "score": 0,
    "hits": [],
    "src": "jobs.ac.uk"
@@ -5448,20 +5439,6 @@
    "src": "Nature Careers"
   },
   {
-   "title": "Canada Impact+ Emerging Leader in Translational Health Technologies, Assistant Professor",
-   "company": "University of Waterloo - Faculty of Engineering",
-   "location": "Waterloo (City), Ontario (CA)",
-   "region": "🇨🇦 加拿大",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866634/canada-impact-emerging-leader-in-translational-health-technologies-assistant-professor/",
-   "desc": "$120,000 to $160,000 + benefits",
-   "score": 0,
-   "hits": [],
-   "src": "Nature Careers"
-  },
-  {
    "title": "Assistant Professor, Canada Impact+ Emerging Leader in the Molecular Basis of Chronic Disease",
    "company": "University of Waterloo - Earth and Environmental Sciences Chair",
    "location": "Waterloo (City), Ontario (CA)",
@@ -5546,20 +5523,6 @@
    "src": "Nature Careers"
   },
   {
-   "title": "Assistant Professor - F.M. Kirby Neurobiology Center, Boston Children's Hospital",
-   "company": "Boston Children's Hospital- F.M. Kirby Neurobiology Center",
-   "location": "Boston, Massachusetts",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866697/assistant-professor-f-m-kirby-neurobiology-center-boston-children-s-hospital/",
-   "desc": "Salary will be competitive and commensurate with experience. The starting salary range is $130,000 to $160,000.",
-   "score": 0,
-   "hits": [],
-   "src": "Nature Careers"
-  },
-  {
    "title": "Tenure-track postodoctoral researchers at ICIQ - MERCI programme",
    "company": "Institute of Chemical Research of Catalonia (ICIQ)",
    "location": "ICIQ - Avinguda Països Catalans, 16, 43007-Tarragona (Spain)",
@@ -5597,6 +5560,48 @@
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12866318/professor-in-artificial-intelligence/",
    "desc": "£Competitive",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Chair & Member - Department of Biostatistics",
+   "company": "St Jude Children's Research Hospital",
+   "location": "Memphis, Tennessee",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867044/chair-and-member-department-of-biostatistics/",
+   "desc": "Commensurate with experience",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "BC Leadership Chair",
+   "company": "School of Molecular Life Sciences, University of Victoria",
+   "location": "Victoria, British Columbia (CA)",
+   "region": "🇨🇦 加拿大",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867634/bc-leadership-chair-/",
+   "desc": "$150,000 - $180,000 at the Associate Professor rank or $210,000 - $260,000 at the Professor rank.",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "\"Canada Emerging Leaders\" Faculty Position in Computational Design and Engineering of Proteins",
+   "company": "Laval University",
+   "location": "Laval University, Quebec, Canada (CA)",
+   "region": "🇨🇦 加拿大",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866255/-canada-emerging-leaders-faculty-position-in-computational-design-and-engineering-of-proteins/",
+   "desc": "Annual salary (12 months) ranging from $96,407 to $170,914",
    "score": 0,
    "hits": [],
    "src": "Nature Careers"
@@ -5709,20 +5714,6 @@
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12865990/otolaryngology-tenure-track-research-faculty-/",
    "desc": "Commensurate with Experience",
-   "score": 0,
-   "hits": [],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Tenure- track Assistant Professor",
-   "company": "Texas A&M University Department of Physics and Astronomy",
-   "location": "College Station, Texas",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866640/tenure-track-assistant-professor/",
-   "desc": "commensurate",
    "score": 0,
    "hits": [],
    "src": "Nature Careers"
@@ -6106,20 +6097,6 @@
    "src": "Science Careers"
   },
   {
-   "title": "Tenure Track Faculty in Computational Biology",
-   "company": "Carnegie Mellon University - Computational Biology Department",
-   "location": "",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "Mon, 09 Nov 2026 14:28:00 -0500",
-   "url": "https://jobs.sciencecareers.org/job/681181/tenure-track-faculty-in-computational-biology/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "desc": "Negotiable : Carnegie Mellon University - Computational Biology Department: We are seeking exceptional candidates for an open-rank, tenure-track faculty position across all areas of computational biology. Pittsburgh, Pennsylvania",
-   "score": 0,
-   "hits": [],
-   "src": "Science Careers"
-  },
-  {
    "title": "Faculty Position in Quantum Information Science (Open Rank)",
    "company": "University of Miami, Physics",
    "location": "",
@@ -6171,6 +6148,20 @@
    "date": "Mon, 23 Nov 2026 18:08:00 -0500",
    "url": "https://jobs.sciencecareers.org/job/681366/tenure-track-faculty-position-in-the-department-of-information-systems/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
    "desc": "120,000-140,000: University of Maryland, Baltimore County: The Department of Information Systems (IS) at UMBC invites applications for one tenure-track faculty position at the Assistant Professor level star... Baltimore, Maryland (US)",
+   "score": 0,
+   "hits": [],
+   "src": "Science Careers"
+  },
+  {
+   "title": "Open Rank Faculty Position in Materials Science and Engineering",
+   "company": "Columbia University in the City of New York",
+   "location": "",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "Mon, 23 Nov 2026 15:22:00 -0500",
+   "url": "https://jobs.sciencecareers.org/job/681365/open-rank-faculty-position-in-materials-science-and-engineering/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "desc": "$120,000 - $315,000: Columbia University in the City of New York: Columbia Engineering invites applications for one or more tenured or tenure-track faculty positions. Appointments at the Associate Professor withou... New York City, New York (US)",
    "score": 0,
    "hits": [],
    "src": "Science Careers"
@@ -6302,6 +6293,34 @@
    "src": "Science Careers"
   },
   {
+   "title": "Professor / Assistant Professor (Tenure Track) of Sustainable Materials Technology",
+   "company": "ETH Zurich",
+   "location": "",
+   "region": "🇪🇺 欧洲",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "Fri, 04 Dec 2026 13:07:00 -0500",
+   "url": "https://jobs.sciencecareers.org/job/681489/professor-assistant-professor-tenure-track-of-sustainable-materials-technology/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "desc": "Competitive: ETH Zurich: The Department of Materials (D-MATL, www.mat.ethz.ch) at ETH Zurich invites applications for the above-mentioned position Zurich (CH)",
+   "score": 0,
+   "hits": [],
+   "src": "Science Careers"
+  },
+  {
+   "title": "Tenure/Tenure Track Assistant or Associate Professor",
+   "company": "University of Texas at Austin",
+   "location": "",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "Fri, 30 Oct 2026 15:40:00 -0500",
+   "url": "https://jobs.sciencecareers.org/job/681043/tenure-tenure-track-assistant-or-associate-professor/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "desc": "OPEN: University of Texas at Austin: Tenure/Tenure Track Assistant or Associate Professor Austin, Texas (US)",
+   "score": 0,
+   "hits": [],
+   "src": "Science Careers"
+  },
+  {
    "title": "Assistant Professor",
    "company": "School of Molecular Life Sciences, University of Victoria",
    "location": "",
@@ -6325,20 +6344,6 @@
    "date": "Fri, 13 Nov 2026 16:50:00 -0500",
    "url": "https://jobs.sciencecareers.org/job/681243/assistant-professor-of-anatomy/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
    "desc": "$68,200 - $72,000 for a 9-month contract: Southern Illinois University Edwardsville - Department of Biological Sciences: Tenure-track Assistant Professor position in human or vertebrate anatomy. Southern Illinois University, Edwardsville",
-   "score": 0,
-   "hits": [],
-   "src": "Science Careers"
-  },
-  {
-   "title": "Tenure/Tenure Track Assistant or Associate Professor",
-   "company": "University of Texas at Austin",
-   "location": "",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "faculty",
-   "date": "Fri, 30 Oct 2026 15:40:00 -0500",
-   "url": "https://jobs.sciencecareers.org/job/681043/tenure-tenure-track-assistant-or-associate-professor/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "desc": "OPEN: University of Texas at Austin: Tenure/Tenure Track Assistant or Associate Professor Austin, Texas (US)",
    "score": 0,
    "hits": [],
    "src": "Science Careers"
@@ -6456,6 +6461,20 @@
    "src": "Science Careers"
   },
   {
+   "title": "Tenure-track Faculty Positions in School of Physical Science and Technology",
+   "company": "ShanghaiTech University",
+   "location": "",
+   "region": "🇨🇳 中国大陆",
+   "type": "Academic post",
+   "level": "faculty",
+   "date": "Tue, 20 Oct 2026 03:59:00 -0500",
+   "url": "https://jobs.sciencecareers.org/job/680813/tenure-track-faculty-positions-in-school-of-physical-science-and-technology-/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "desc": "Starting salary will be competitive and commensurate with qualifications and experience: ShanghaiTech University: This search is open to candidates in all broadly defined areas of Materials, Physics and Chemistry. Shanghai (CN)",
+   "score": 0,
+   "hits": [],
+   "src": "Science Careers"
+  },
+  {
    "title": "Assistant Professor (Tenure Track), Two Positions",
    "company": "University of Maryland School of Pharmacy",
    "location": "",
@@ -6567,6 +6586,24 @@
     "physiolog"
    ],
    "src": "Nature Careers"
+  },
+  {
+   "title": "Postdoctoral fellow in Medical Inflammation Research",
+   "company": "Uppsala University",
+   "location": "Sweden",
+   "region": "🇪🇺 欧洲",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 12:55:20 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-fellow-in-medical-inflammation-research/",
+   "desc": "Postdoctoral Fellow In Medical Inflammation Research Uppsala University, Department of Medical Biochemistry and Microbiology The Department of Medical Biochemistry and Microbiology (IMBIM) at Uppsala University provides a broad international environment...",
+   "score": 4,
+   "hits": [
+    "rna",
+    "biochem",
+    "microbiolog"
+   ],
+   "src": "jobRxiv"
   },
   {
    "title": "Postdoctoral Position in Circular RNA Biology and Inflammatory Bowel Disease",
@@ -6705,6 +6742,24 @@
     "microbiolog"
    ],
    "src": "jobRxiv"
+  },
+  {
+   "title": "Senior Research Associate in Molecular Neuroscience",
+   "company": "University of Bristol",
+   "location": "Bristol",
+   "region": "🇬🇧 英国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "closes 10 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTX888/senior-research-associate-in-molecular-neuroscience",
+   "desc": "Biochemistry and Biomedical Sciences",
+   "score": 3,
+   "hits": [
+    "biochem",
+    "biomedic",
+    "neuroscience"
+   ],
+   "src": "jobs.ac.uk"
   },
   {
    "title": "Postdoctoral Fellow: mRNA Modifications and Therapeutics",
@@ -6847,22 +6902,6 @@
    "src": "Science Careers"
   },
   {
-   "title": "Research Associate",
-   "company": "University of Alberta",
-   "location": "Canada",
-   "region": "🇨🇦 加拿大",
-   "type": "Part-time",
-   "level": "postdoc",
-   "date": "Wed, 02 Dec 2026 17:14:00 +0000",
-   "url": "https://jobrxiv.org/job/research-associate-95/",
-   "desc": "Job Title Research Associate Job Description This competition is restricted to internal applicants of the University of Alberta. Please log in to verify your internal candidate status. This position has...",
-   "score": 2,
-   "hits": [
-    "rna"
-   ],
-   "src": "jobRxiv"
-  },
-  {
    "title": "Research Fellow (Cellular and Molecular Metabolism)",
    "company": "Nanyang Technological University",
    "location": "Singapore",
@@ -6911,6 +6950,40 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Research Associate",
+   "company": "University of British Columbia Faculty",
+   "location": "Canada",
+   "region": "🇨🇦 加拿大",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 15:38:37 +0000",
+   "url": "https://jobrxiv.org/job/research-associate-98/",
+   "desc": "Research Associate The Department of Biochemistry &#038; Molecular Biology at the University of British Columbia will be hiring a Research Associate at 80% FTE (32 work hours per week) to...",
+   "score": 2,
+   "hits": [
+    "molecular biology",
+    "biochem"
+   ],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Postdoctoral position (m/f/d) | Evolution of sociality in nematode towers",
+   "company": "Max Planck Society",
+   "location": "Germany",
+   "region": "🇪🇺 欧洲",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 01:34:13 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-position-m-f-d-evolution-of-sociality-in-nematode-towers/",
+   "desc": "Postdoctoral Position (M/F/D) &#124; Evolution Of Sociality In Nematode Towers Scientist Radolfzell / Konstanz Developmental And Evolutionary Biology &#038; Genetics Microbiology &#038; Ecology Job Code: 182 Job Offer from December...",
+   "score": 2,
+   "hits": [
+    "genetic",
+    "microbiolog"
+   ],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Research Associate – Biochemistry",
    "company": "The University of British Columbia",
    "location": "Canada",
@@ -6924,6 +6997,23 @@
    "hits": [
     "molecular biology",
     "biochem"
+   ],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Associate – Interdisciplinary Studies of Viral Replication and Assembly",
+   "company": "University of British Columbia Faculty",
+   "location": "Canada",
+   "region": "🇨🇦 加拿大",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 17:58:29 +0000",
+   "url": "https://jobrxiv.org/job/research-associate-interdisciplinary-studies-of-viral-replication-and-assembly/",
+   "desc": "Job Title Research Associate &#8211; Interdisciplinary Studies of Viral Replication and Assembly Job Description The Department of Microbiology &#038; Immunology at the University of British Columbia Vancouver campus invites applications...",
+   "score": 2,
+   "hits": [
+    "immunolog",
+    "microbiolog"
    ],
    "src": "jobRxiv"
   },
@@ -7058,19 +7148,18 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Senior Research Fellow",
-   "company": "UCL",
+   "title": "Clinical Research Fellow",
+   "company": "University of Oxford",
    "location": "United Kingdom (UK)",
    "region": "🇬🇧 英国",
-   "type": "Full-time",
+   "type": "Part-time",
    "level": "postdoc",
-   "date": "Wed, 09 Dec 2026 01:33:18 +0000",
-   "url": "https://jobrxiv.org/job/senior-research-fellow-8/",
-   "desc": "Senior Research Fellow We are seeking a talented and highly motivated computational biologist with expertise in viral genomics, metagenomics, molecular evolution and statistical genetics to join the research group of...",
+   "date": "Thu, 10 Dec 2026 07:17:22 +0000",
+   "url": "https://jobrxiv.org/job/clinical-research-fellow-37/",
+   "desc": "Clinical Research Fellow An exciting opportunity has arisen for a highly motivated and enthusiastic Clinical Research Fellow in Cardiovascular CT to join the internationally recognised research teams within the Division...",
    "score": 2,
    "hits": [
-    "genetic",
-    "genomic"
+    "rna"
    ],
    "src": "jobRxiv"
   },
@@ -7223,23 +7312,6 @@
    "hits": [
     "genomic",
     "cancer"
-   ],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral Fellow in Computational and Spatial Pathology of the Lung",
-   "company": "The University of British Columbia",
-   "location": "Canada",
-   "region": "🇨🇦 加拿大",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Thu, 26 Nov 2026 16:19:15 +0000",
-   "url": "https://jobrxiv.org/job/the-university-of-british-columbia-27778-postdoctoral-fellow-in-computational-and-spatial-pathology-of-the-lung/",
-   "desc": "The Department of Biochemistry and Molecular Biology, the Edwin S.H. Leong Centre for Healthy Aging, and the Department of Pathology and Laboratory Medicine at the University of British Columbia (UBC)...",
-   "score": 2,
-   "hits": [
-    "molecular biology",
-    "biochem"
    ],
    "src": "jobRxiv"
   },
@@ -7651,6 +7723,22 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Postdoctoral Researcher (f/m/d) in Archaeogenetics (GenderTech)",
+   "company": "Max Planck Society",
+   "location": "Germany",
+   "region": "🇪🇺 欧洲",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 01:34:13 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-researcher-f-m-d-in-archaeogenetics-gendertech/",
+   "desc": "Postdoctoral Researcher (f/m/d) in Archaeogenetics (GenderTech) Scientist Leipzig Developmental and Evolutionary Biology &#038; Genetics Behavioral Sciences Cognitive Research Job Code: CF-16-2026 The Max Planck Institute for Evolutionary Anthropology (MPI EVA)...",
+   "score": 1,
+   "hits": [
+    "genetic"
+   ],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Postdoctoral Research Assistant in Microbiology",
    "company": "University of Oxford",
    "location": "United Kingdom (UK)",
@@ -7663,6 +7751,22 @@
    "score": 1,
    "hits": [
     "microbiolog"
+   ],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow (Chemistry/Biochemistry/Synthetic Biology)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 04:51:14 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-chemistry-biochemistry-synthetic-biology/",
+   "desc": "Research Fellow Opportunity The School of Chemistry, Chemical Engineering and Biotechnology (CCEB) is an interdisciplinary joint school under College of Engineering and College of Science at NTU Singapore. It brings...",
+   "score": 1,
+   "hits": [
+    "biochem"
    ],
    "src": "jobRxiv"
   },
@@ -7775,6 +7879,22 @@
    "score": 1,
    "hits": [
     "microbiolog"
+   ],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Clinical Research Fellow in Paediatric Retina",
+   "company": "University of Oxford",
+   "location": "United Kingdom (UK)",
+   "region": "🇬🇧 英国",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 07:17:22 +0000",
+   "url": "https://jobrxiv.org/job/clinical-research-fellow-in-paediatric-retina/",
+   "desc": "Clinical Research Fellow in Paediatric Retina We are seeking a Clinical Research Fellow in Paediatric Retina to join us at the Nuffield Department of Clinical Neurosciences (NDCN), University of Oxford....",
+   "score": 1,
+   "hits": [
+    "neuroscience"
    ],
    "src": "jobRxiv"
   },
@@ -8083,22 +8203,6 @@
    "src": "jobs.ac.uk"
   },
   {
-   "title": "Postdoctoral Scientist | PNAC | Dr Ivana Bukvin | LMB 3138",
-   "company": "MRC Laboratory of Molecular Biology",
-   "location": "Cambridge",
-   "region": "🇬🇧 英国",
-   "type": "Academic post",
-   "level": "postdoc",
-   "date": "closes 03 Jan",
-   "url": "https://www.jobs.ac.uk/job/DTU201/postdoctoral-scientist-pnac-dr-ivana-bukvin-lmb-3138",
-   "desc": "",
-   "score": 1,
-   "hits": [
-    "molecular biology"
-   ],
-   "src": "jobs.ac.uk"
-  },
-  {
    "title": "Postdoctoral Scientist (Computational) | PNAC | Dr Ivana Bukvin | LMB 3139",
    "company": "MRC Laboratory of Molecular Biology",
    "location": "Cambridge",
@@ -8107,6 +8211,22 @@
    "level": "postdoc",
    "date": "closes 03 Jan",
    "url": "https://www.jobs.ac.uk/job/DTU203/postdoctoral-scientist-computational-pnac-dr-ivana-bukvin-lmb-3139",
+   "desc": "",
+   "score": 1,
+   "hits": [
+    "molecular biology"
+   ],
+   "src": "jobs.ac.uk"
+  },
+  {
+   "title": "Postdoctoral Scientist | PNAC | Dr Ivana Bukvin | LMB 3138",
+   "company": "MRC Laboratory of Molecular Biology",
+   "location": "Cambridge",
+   "region": "🇬🇧 英国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "closes 03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTU201/postdoctoral-scientist-pnac-dr-ivana-bukvin-lmb-3138",
    "desc": "",
    "score": 1,
    "hits": [
@@ -8355,6 +8475,54 @@
    "src": "Nature Careers"
   },
   {
+   "title": "Postdoctoral Fellow Computational Biology – Lung Cancer Initiation & Progression - Swanton Lab",
+   "company": "Francis Crick Institute",
+   "location": "London (Central), London (Greater) (GB)",
+   "region": "🇬🇧 英国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866861/postdoctoral-fellow-computational-biology-lung-cancer-initiation-and-progression-swanton-lab/",
+   "desc": "From £47,500 with benefits, subject to skills and experience",
+   "score": 1,
+   "hits": [
+    "cancer"
+   ],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Post-doctoral Research Fellow - Rashidian Lab",
+   "company": "Dana-Farber Cancer Institute (DFCI)",
+   "location": "Boston, Massachusetts",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866774/post-doctoral-research-fellow-rashidian-lab/",
+   "desc": "$72,000 - $76,385",
+   "score": 1,
+   "hits": [
+    "cancer"
+   ],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Postdoctoral Research Fellow - Gu Lab",
+   "company": "Dana-Farber Cancer Institute (DFCI)",
+   "location": "Boston, Massachusetts",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866265/postdoctoral-research-fellow-gu-lab/",
+   "desc": "$72,000 - $76,385",
+   "score": 1,
+   "hits": [
+    "cancer"
+   ],
+   "src": "Nature Careers"
+  },
+  {
    "title": "Postdoctoral Research Fellow/Sciensits – Immunology and Inflammatory Microproteins",
    "company": "Duke-NUS",
    "location": "Singapore (SG)",
@@ -8419,6 +8587,22 @@
    "src": "Nature Careers"
   },
   {
+   "title": "Research Associate - Molecular Biology",
+   "company": "Baylor College of Medicine (BCM)",
+   "location": "Houston, TX",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867648/research-associate-molecular-biology/",
+   "desc": "$65,000 - $75,000",
+   "score": 1,
+   "hits": [
+    "molecular biology"
+   ],
+   "src": "Nature Careers"
+  },
+  {
    "title": "POST-DOCTORAL RESEARCHER IN PROTEIN BIOCHEMISTRY AND CELL SIGNALING",
    "company": "French National Institute for Health Research (INSERM)",
    "location": "France, Rennes",
@@ -8460,22 +8644,6 @@
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12867449/postdoc-breast-cancer-protein-ligand-discovery/",
    "desc": "NIH NRSA postdoctoral scale",
-   "score": 1,
-   "hits": [
-    "cancer"
-   ],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Postdoctoral Research Fellow - Gu Lab",
-   "company": "Dana-Farber Cancer Institute (DFCI)",
-   "location": "Boston, Massachusetts",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "postdoc",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866265/postdoctoral-research-fellow-gu-lab/",
-   "desc": "$72,000 - $76,385",
    "score": 1,
    "hits": [
     "cancer"
@@ -8659,6 +8827,22 @@
    "src": "Science Careers"
   },
   {
+   "title": "Postdoctoral Fellow",
+   "company": "UC Irvine",
+   "location": "",
+   "region": "🇺🇸 美国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 05:00:00 -0500",
+   "url": "https://jobs.sciencecareers.org/job/681532/postdoctoral-fellow/?TrackID=9&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "desc": "Up to $64,480 per year + benefits: UC Irvine: Postdoctoral Fellow in cancer research at University of California Irvine United States (US)",
+   "score": 1,
+   "hits": [
+    "cancer"
+   ],
+   "src": "Science Careers"
+  },
+  {
    "title": "Principal Research Scientist I",
    "company": "AbbVie",
    "location": "United States (US)",
@@ -8668,6 +8852,34 @@
    "date": "Fri, 04 Dec 2026 23:25:27 +0000",
    "url": "https://jobrxiv.org/job/principal-research-scientist-i-18/",
    "desc": "AbbVie Product Development Science And Technology (PDS&#038;T) Biologics Analytical-Cmc Strategy AbbVie Product Development Science and Technology (PDS&#038;T) Biologics Analytical-CMC Strategy is responsible for driving the analytical CMC control strategy for...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "3 Postdoctoral Researcher positions in Biodiversity Science and Statistical Ecology",
+   "company": "University of Helsinki",
+   "location": "Finland",
+   "region": "🇪🇺 欧洲",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 11:32:59 +0000",
+   "url": "https://jobrxiv.org/job/3-postdoctoral-researcher-positions-in-biodiversity-science-and-statistical-ecology/",
+   "desc": "Postdoctoral Researcher Positions in Biodiversity Science and Statistical Ecology The Department of Organismal and Evolutionary Biology invites applications for two postdoctoral researchers in biodiversity science and one for statistical ecology...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Associate",
+   "company": "University of British Columbia Faculty",
+   "location": "Canada",
+   "region": "🇨🇦 加拿大",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 17:58:29 +0000",
+   "url": "https://jobrxiv.org/job/research-associate-99/",
+   "desc": "Job Title Research Associate Job Summary The Sustainable Water Innovation and Research Laboratory (SWIRL) in the Department of Chemical and Biological Engineering at the University of British Columbia, Vancouver campus,...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -8890,20 +9102,6 @@
    "type": "Full-time",
    "level": "postdoc",
    "date": "Thu, 12 Nov 2026 15:39:40 +0000",
-   "url": "https://jobrxiv.org/job/senior-research-fellow-civil-engineering-environmental-engineering/",
-   "desc": "Senior Research Fellow The School of Civil and Environmental Engineering (CEE) is a leading institution for Sustainable Built Environment, playing an integral role in education, research innovation, and professional services....",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Senior Research Fellow (Civil Engineering/ Environmental Engineering)",
-   "company": "Nanyang Technological University",
-   "location": "Singapore",
-   "region": "🇸🇬 新加坡",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Thu, 12 Nov 2026 15:39:40 +0000",
    "url": "https://jobrxiv.org/job/senior-research-fellow-civil-engineering-environmental-engineering-2/",
    "desc": "Senior Research Fellow The School of Civil and Environmental Engineering (CEE) is a leading institution for Sustainable Built Environment, playing an integral role in education, research innovation, and professional services....",
    "score": 0,
@@ -8925,6 +9123,20 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Senior Research Fellow (Civil Engineering/ Environmental Engineering)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Thu, 12 Nov 2026 15:39:40 +0000",
+   "url": "https://jobrxiv.org/job/senior-research-fellow-civil-engineering-environmental-engineering/",
+   "desc": "Senior Research Fellow The School of Civil and Environmental Engineering (CEE) is a leading institution for Sustainable Built Environment, playing an integral role in education, research innovation, and professional services....",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Research Associate",
    "company": "University of British Columbia Faculty",
    "location": "Canada",
@@ -8939,20 +9151,6 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Research Fellow (Computer Science/Physics/Math)",
-   "company": "Nanyang Technological University",
-   "location": "Singapore",
-   "region": "🇸🇬 新加坡",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Sat, 07 Nov 2026 00:34:58 +0000",
-   "url": "https://jobrxiv.org/job/research-fellow-computer-science-physics-math/",
-   "desc": "Research Fellow Position at NTU Singapore Young and research-intensive, Nanyang Technological University, Singapore (NTU Singapore) is ranked among the world&apos;s top universities. NTU&apos;s College of Computing and Data Science (CCDS)...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
    "title": "Postdoc Position (f/m/d) | Theory Group",
    "company": "Max Planck Society",
    "location": "Germany",
@@ -8962,20 +9160,6 @@
    "date": "Thu, 12 Nov 2026 17:02:14 +0000",
    "url": "https://jobrxiv.org/job/postdoc-position-f-m-d-theory-group/",
    "desc": "Postdoc Position Theory Group Scientist Garching Astronomy &#038; Astrophysics Particle, Plasma and Quantum Physics Job Offer from November 12, 2026 The Theory Group at the Max Planck Institute for Physics...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Scientific Research Associate – Support and leadership of an experimental project in the field of laser and plasma physics",
-   "company": "Helmholtz Association of German Research Centers",
-   "location": "Germany",
-   "region": "🇪🇺 欧洲",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Wed, 11 Nov 2026 03:28:57 +0000",
-   "url": "https://jobrxiv.org/job/scientific-research-associate-support-and-leadership-of-an-experimental-project-in-the-field-of-laser-and-plasma-physics/",
-   "desc": "Scientific Research Associate &#8211; Support And Leadership Of An Experimental Project In The Field Of Laser And Plasma Physics The Institute of Fusion Energy and Nuclear Waste Management – Plasma...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9018,6 +9202,20 @@
    "date": "Tue, 28 Jul 2026 18:26:41 +0000",
    "url": "https://jobrxiv.org/job/postdoctoral-researcher-positions-statistical-physics-and-active-matter-2/",
    "desc": "Postdoctoral Researcher Positions &#124; Statistical Physics and Active Matter In the Department of Living Matter Physics (LMP) we seek to fill several Postdoctoral Researcher positions &#8211; Statistical Physics and Active...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow or Senior Research Fellow (Biostatistics)",
+   "company": "Monash University",
+   "location": "Australia",
+   "region": "🇦🇺 澳新",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 06:44:34 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-or-senior-research-fellow-biostatistics/",
+   "desc": "Research Fellow or Senior Research Fellow (Biostatistics) Job No.: 702007 Location: Alfred campus Employment Type: Full-time Duration: 3 year fixed-term appointment Remuneration: $123,138 &#8211; $146,228 pa Level B (plus 17%...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9135,6 +9333,76 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Postdoctoral Position to Study Bone Tissue Repair and Vascularization at Un",
+   "company": "University of Rochester Medical Center",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 16:51:11 +0000",
+   "url": "https://jobrxiv.org/job/university-of-rochester-medical-center-27778-postdoctoral-position-to-study-bone-tissue-repair-and-vascularization-at-un/",
+   "desc": "A postdoctoral fellow position is available at the Center for Musculoskeletal Research, University of Rochester School of Medicine. We are seeking a highly motivated individual to join our NIH-funded research...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow (Postdoctoral Fellow)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 00:00:10 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-postdoctoral-fellow/",
+   "desc": "NTU College Of Computing And Data Science Young and research-intensive, Nanyang Technological University, Singapore (NTU Singapore) is ranked among the world&apos;s top universities. NTU&apos;s College of Computing and Data Science...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Postdoctoral Fellow, Complex in Vitro Systems Lab, Homan Lab",
+   "company": "Genentech",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 22:42:00 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-fellow-complex-in-vitro-systems-lab-homan-lab/",
+   "desc": "Postdoctoral Research Fellow Position A postdoctoral research fellow position is available in the lung functional team of the Complex in Vitro Systems (CiS) group within Translational Safety at Genentech. Our...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Postdoctoral Fellow – Research Oncology, West Lab",
+   "company": "Genentech",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 22:42:00 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-fellow-research-oncology-west-lab/",
+   "desc": "Postdoctoral Fellow Position at Genentech We advance science so that we all have more time with the people we love. A Postdoctoral Fellow position is available for a highly motivated...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Postdoctoral Fellows",
+   "company": "Australian National University",
+   "location": "Australia",
+   "region": "🇦🇺 澳新",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 20:57:05 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-fellows/",
+   "desc": "Postdoctoral Fellows Three Postdoctoral Fellow positions are available working towards the discovery of new and improved gene-editing and wheat transformation technologies and methodologies. The Postdoctoral Fellows will be part of...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Research Fellow",
    "company": "UCL",
    "location": "United Kingdom (UK)",
@@ -9163,6 +9431,20 @@
    "src": "jobRxiv"
   },
   {
+   "title": "Principal Research Scientist I / Senior Scientist II, AI & Computational Toxicology",
+   "company": "AbbVie",
+   "location": "United States (US)",
+   "region": "🇺🇸 美国",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 14:26:30 +0000",
+   "url": "https://jobrxiv.org/job/principal-research-scientist-i-senior-scientist-ii-ai-computational-toxicology/",
+   "desc": "Computational Toxicology Scientist AbbVie&apos;s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
    "title": "Postdoctoral Research Associate in Geometric Group Theory",
    "company": "University of Oxford",
    "location": "United Kingdom (UK)",
@@ -9172,6 +9454,34 @@
    "date": "Wed, 09 Dec 2026 11:09:59 +0000",
    "url": "https://jobrxiv.org/job/postdoctoral-research-associate-in-geometric-group-theory/",
    "desc": "Postdoctoral Research Associate in Geometric Group Theory We are currently inviting applications for a Postdoctoral Research Associate to work with Professor Dawid Kielak at the Mathematical Institute, University of Oxford....",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow (Infrared Photodetections)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 04:51:14 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-infrared-photodetections/",
+   "desc": "Research Fellow The School of Materials Science and Engineering (MSE) provides a vibrant and nurturing environment for staff and students to carry out inter-disciplinary research in key areas such as...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow (Infrared Materials)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 04:51:14 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-infrared-materials/",
+   "desc": "Research Fellow Position The School of Materials Science and Engineering (MSE) provides a vibrant and nurturing environment for staff and students to carry out inter-disciplinary research in key areas such...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9261,20 +9571,6 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Research Associate (GNSS / Geodesy)",
-   "company": "Nanyang Technological University",
-   "location": "Singapore",
-   "region": "🇸🇬 新加坡",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Tue, 08 Dec 2026 04:11:01 +0000",
-   "url": "https://jobrxiv.org/job/research-associate-gnss-geodesy/",
-   "desc": "Research Associate (GNSS / Geodesy) The Earth Observatory of Singapore (EOS) is a Research Centre of Excellence at Nanyang Technological University (NTU). It conducts fundamental research on earthquakes, volcanoes, tsunamis...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
    "title": "Research Fellow (Distributed Control, Security of Cyber-Physical Systems, Network Science)",
    "company": "Nanyang Technological University",
    "location": "Singapore",
@@ -9303,57 +9599,57 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Postdoc (f/m/d) Organic Synthesis of Radiolabeling Precursors for PD-L1-Targeted Radioligands – 2026/145",
-   "company": "Helmholtz Association of German Research Centers",
-   "location": "Germany",
-   "region": "🇪🇺 欧洲",
-   "type": "Part-time",
+   "title": "Research Associate (GNSS / Geodesy)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
    "level": "postdoc",
-   "date": "Sat, 05 Dec 2026 05:46:42 +0000",
-   "url": "https://jobrxiv.org/job/postdoc-f-m-d-organic-synthesis-of-radiolabeling-precursors-for-pd-l1-targeted-radioligands-2026-145/",
-   "desc": "Postdoc In The Field Of Organic Synthesis Of Radiolabeling Precursors For PD-L1-Targeted Radioligands With cutting-edge research in the fields of ENERGY, HEALTH and MATTER, around 1,500 employees from more than...",
+   "date": "Tue, 08 Dec 2026 04:11:01 +0000",
+   "url": "https://jobrxiv.org/job/research-associate-gnss-geodesy/",
+   "desc": "Research Associate (GNSS / Geodesy) The Earth Observatory of Singapore (EOS) is a Research Centre of Excellence at Nanyang Technological University (NTU). It conducts fundamental research on earthquakes, volcanoes, tsunamis...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
   },
   {
-   "title": "Postdoc (f/m/d) for macroscopic Janus tracer particles and parabolic flight experiment – 2026/142",
-   "company": "Helmholtz Association of German Research Centers",
-   "location": "Germany",
-   "region": "🇪🇺 欧洲",
-   "type": "Part-time",
-   "level": "postdoc",
-   "date": "Sat, 05 Dec 2026 05:46:42 +0000",
-   "url": "https://jobrxiv.org/job/postdoc-f-m-d-for-macroscopic-janus-tracer-particles-and-parabolic-flight-experiment-2026-142/",
-   "desc": "Postdoc (f/m/d) for Macroscopic Janus Tracer Particles and Parabolic Flight Experiment The Institute of Fluid Dynamics is conducting basic and applied research in the fields of thermo-fluid dynamics and magnetohydrodynamics...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases- with a focus on Alzheimer´s Disease and ALS (scholarship)",
-   "company": "Karolinska Institute",
-   "location": "Sweden",
-   "region": "🇪🇺 欧洲",
-   "type": "Part-time",
-   "level": "postdoc",
-   "date": "Fri, 04 Dec 2026 22:54:22 +0000",
-   "url": "https://jobrxiv.org/job/postdoctoral-scholarship-in-chat-pet-tracer-development-and-molecular-imaging-for-neurodegenerative-diseases-with-a-focus-on-alzheimers-disease-and-als-scholarship/",
-   "desc": "Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases Do you want to contribute to top quality medical research? Cholinergic Pathobiology PET-Imaging – Darreh Shori Group Associate...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral Scholar in Retinal Disease Mechanisms and Therapeutic Target Validation (Au Lab)",
-   "company": "UCLA",
+   "title": "Associate Research Scientist (Computational)",
+   "company": "Columbia University Irving Medical Center",
    "location": "United States (US)",
    "region": "🇺🇸 美国",
    "type": "Full-time",
    "level": "postdoc",
-   "date": "Fri, 04 Dec 2026 18:28:40 +0000",
-   "url": "https://jobrxiv.org/job/postdoctoral-scholar-in-retinal-disease-mechanisms-and-therapeutic-target-validation-au-lab/",
-   "desc": "Postdoctoral Scholar in Retinal Disease Mechanisms and Therapeutic Target Validation (Au Lab) Position title: Postdoctoral Scholar in Retinal Disease Mechanisms and Therapeutic Target Validation Salary range: The posted UC salary...",
+   "date": "Thu, 10 Dec 2026 20:05:30 +0000",
+   "url": "https://jobrxiv.org/job/columbia-university-irving-medical-center-27778-associate-research-scientist-computational/",
+   "desc": "Position Summary Columbia University’s Department of Systems Biology is seeking a qualified candidate for a senior-level, strictly computational research position of Associate Research Scientist in Dr. Andrea Califano’s laboratory (http://califano.c2b2.columbia.edu/)....",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Seeking a Postdoctoral Researcher or Research Associate (26-1950)",
+   "company": "RIKEN",
+   "location": "Japan",
+   "region": "🇯🇵 日本",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 14:25:07 +0000",
+   "url": "https://jobrxiv.org/job/seeking-a-postdoctoral-researcher-or-research-associate-26-1950/",
+   "desc": "Postdoctoral Researcher Or Research Associate Laboratory for Advanced Biomolecular Engineering RIKEN Center for Integrative Medical Sciences (Team Director: Shunsuke Tagami) In the Laboratory for Advanced Biomolecular Engineering, RIKEN Center for...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Seeking a Research Scientist (26-10022)",
+   "company": "RIKEN",
+   "location": "Japan",
+   "region": "🇯🇵 日本",
+   "type": "Part-time",
+   "level": "postdoc",
+   "date": "Thu, 10 Dec 2026 14:25:07 +0000",
+   "url": "https://jobrxiv.org/job/seeking-a-research-scientist-26-10022/",
+   "desc": "Research Scientist Position Laboratory for Brain Development and Disorders RIKEN Center for Brain Science (Team Director: Aya Ishida) Our lab aims to understand fundamental mechanisms of postnatal brain development and...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9373,43 +9669,43 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Postdoc in nuclear materials science",
-   "company": "KTH Royal Institute of Technology",
+   "title": "Research Fellow (Physics)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 04:51:14 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-physics-8/",
+   "desc": "Research Fellow Position The School of Physical and Mathematical Sciences (SPMS) at NTU Singapore is a leading centre for education and research in physics, mathematics, and related interdisciplinary fields. The...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Research Fellow (Physics)",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "region": "🇸🇬 新加坡",
+   "type": "Full-time",
+   "level": "postdoc",
+   "date": "Wed, 09 Dec 2026 04:51:14 +0000",
+   "url": "https://jobrxiv.org/job/research-fellow-physics-9/",
+   "desc": "Research Fellow Position The School of Physical and Mathematical Sciences (SPMS) at NTU Singapore is a leading centre for education and research in physics, mathematics, and related interdisciplinary fields. The...",
+   "score": 0,
+   "hits": [],
+   "src": "jobRxiv"
+  },
+  {
+   "title": "Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases- with a focus on Alzheimer´s Disease and ALS (scholarship)",
+   "company": "Karolinska Institute",
    "location": "Sweden",
    "region": "🇪🇺 欧洲",
    "type": "Part-time",
    "level": "postdoc",
-   "date": "Wed, 09 Dec 2026 01:44:19 +0000",
-   "url": "https://jobrxiv.org/job/postdoc-in-nuclear-materials-science/",
-   "desc": "Postdoc In Nuclear Materials Science We are seeking one postdoctoral researcher to work on nuclear materials research in various collaborative projects. Within Solstice, NuMaP and FUNLAB, funded by the Swedish...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Research Fellow",
-   "company": "UCL",
-   "location": "United Kingdom (UK)",
-   "region": "🇬🇧 英国",
-   "type": "Part-time",
-   "level": "postdoc",
-   "date": "Wed, 09 Dec 2026 01:33:18 +0000",
-   "url": "https://jobrxiv.org/job/research-fellow-184/",
-   "desc": "Research Fellow Applications are invited for a full-time Research Fellow position to work with Dr. Mikhail Karpukhin on the ERC-funded project &#8220;Eigenvalue optimisation and Minimal surfaces&#8221;. The project focuses on...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral Fellow, DDSAI – Neurology",
-   "company": "Johnson and Johnson",
-   "location": "United Kingdom (UK)",
-   "region": "🇬🇧 英国",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Wed, 09 Dec 2026 00:26:05 +0000",
-   "url": "https://jobrxiv.org/job/postdoctoral-fellow-ddsai-neurology/",
-   "desc": "Post-doctoral Fellow, Data Science and Artificial Intelligence (DDSAI) Johnson &#038; Johnson Innovative Medicine R&#038;D recruiting for a Postdoctoral Fellow, Data Science to work at the interface between Neurology Discovery, Translational...",
+   "date": "Fri, 04 Dec 2026 22:54:22 +0000",
+   "url": "https://jobrxiv.org/job/postdoctoral-scholarship-in-chat-pet-tracer-development-and-molecular-imaging-for-neurodegenerative-diseases-with-a-focus-on-alzheimers-disease-and-als-scholarship/",
+   "desc": "Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases Do you want to contribute to top quality medical research? Cholinergic Pathobiology PET-Imaging – Darreh Shori Group Associate...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9485,20 +9781,6 @@
    "src": "jobRxiv"
   },
   {
-   "title": "Research Scientist, Molecular AI",
-   "company": "Takeda Pharmaceuticals",
-   "location": "United States (US)",
-   "region": "🇺🇸 美国",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Tue, 18 Aug 2026 15:33:46 +0000",
-   "url": "https://jobrxiv.org/job/research-scientist-molecular-ai/",
-   "desc": "Research Scientist We are seeking a Research Scientist to help shape the future of AI-enabled drug discovery at Takeda, with a focus on structure-guided small-molecule design. Working across AI/ML, structural...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
    "title": "Bhaumik Prize Postdoctoral Fellow 2026_2027",
    "company": "UCLA",
    "location": "United States (US)",
@@ -9550,34 +9832,6 @@
    "date": "Tue, 01 Dec 2026 13:28:42 +0000",
    "url": "https://jobrxiv.org/job/principal-research-scientist-i-17/",
    "desc": "AbbVie Biomarker Program Management Role AbbVie strongly believes in the importance of identifying patients who are most likely to benefit from the medicines that they develop and commercialize. To this...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral researcher with specialization in NMR spectroscopy",
-   "company": "Uppsala University",
-   "location": "Sweden",
-   "region": "🇪🇺 欧洲",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Fri, 27 Nov 2026 11:47:26 +0000",
-   "url": "https://jobrxiv.org/job/postdoctoral-researcher-with-specialization-in-nmr-spectroscopy/",
-   "desc": "Postdoctoral Researcher In Chemistry With Specialization In NMR Spectroscopy Uppsala University, Disciplinary Domain of Science and Technology, Faculty of Chemistry, Department of Chemistry &#8211; BMC Department of Chemistry for Life...",
-   "score": 0,
-   "hits": [],
-   "src": "jobRxiv"
-  },
-  {
-   "title": "Postdoctoral Research Associate in Single Molecule Biophysics",
-   "company": "University of Oxford",
-   "location": "United Kingdom (UK)",
-   "region": "🇬🇧 英国",
-   "type": "Full-time",
-   "level": "postdoc",
-   "date": "Fri, 27 Nov 2026 06:32:10 +0000",
-   "url": "https://jobrxiv.org/job/postdoctoral-research-associate-in-single-molecule-biophysics-2/",
-   "desc": "Postdoctoral Research Associate in Single Molecule Biophysics Applications are invited for a Postdoctoral Research Associate in Single Molecule Biophysics to join the research group of Professor Madhavi Krishnan within the...",
    "score": 0,
    "hits": [],
    "src": "jobRxiv"
@@ -9919,20 +10173,6 @@
    "src": "Nature Careers"
   },
   {
-   "title": "Senior Research Scientist - Exosome Process development",
-   "company": "Pandorum Technologies",
-   "location": "Bangalore City, Bangalore (IN)",
-   "region": "🇮🇳 印度",
-   "type": "Academic post",
-   "level": "postdoc",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12866297/senior-research-scientist-exosome-process-development/",
-   "desc": "As per industry stds",
-   "score": 0,
-   "hits": [],
-   "src": "Nature Careers"
-  },
-  {
    "title": "Postdoctoral Research Associate - Computational Sciences",
    "company": "St Jude Children's Research Hospital",
    "location": "Memphis, Tennessee",
@@ -9969,20 +10209,6 @@
    "level": "postdoc",
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12867158/postdoctoral-research-associate-imaging-sciences/",
-   "desc": "Commensurate with experience",
-   "score": 0,
-   "hits": [],
-   "src": "Nature Careers"
-  },
-  {
-   "title": "Postdoctoral Research Associate - Hematology",
-   "company": "St Jude Children's Research Hospital",
-   "location": "Memphis, Tennessee",
-   "region": "🇺🇸 美国",
-   "type": "Academic post",
-   "level": "postdoc",
-   "date": "",
-   "url": "https://www.nature.com/naturecareers/job/12865635/postdoctoral-research-associate-hematology/",
    "desc": "Commensurate with experience",
    "score": 0,
    "hits": [],
@@ -10068,6 +10294,48 @@
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12867055/postdoctoral-position-photonics-and-optomechanics/",
    "desc": "$78,000",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Crick PACE Postdoctoral Fellowship",
+   "company": "Francis Crick Institute",
+   "location": "London (Central), London (Greater) (GB)",
+   "region": "🇬🇧 英国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867644/crick-pace-postdoctoral-fellowship/",
+   "desc": "From £47,500 with benefits, subject to skills and experience",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "SD-26159-POSTDOC IN SILICON CARBIDE NANOPHOTONIC QUANTUM DEVICES",
+   "company": "Luxembourg Institute of Science and Technology (LIST)",
+   "location": "Luxembourg",
+   "region": "🇪🇺 欧洲",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866289/sd-26159-postdoc-in-silicon-carbide-nanophotonic-quantum-devices/",
+   "desc": "gross monthly salary between €6094 and €6678, paid over 13 months (€79.222–€86.814 annually)",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Postdoctoral Fellow - Bull Lab",
+   "company": "Francis Crick Institute",
+   "location": "London (Central), London (Greater) (GB)",
+   "region": "🇬🇧 英国",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12867633/postdoctoral-fellow-bull-lab/",
+   "desc": "From £47,500 with benefits, subject to skills and experience",
    "score": 0,
    "hits": [],
    "src": "Nature Careers"
@@ -10180,6 +10448,20 @@
    "date": "",
    "url": "https://www.nature.com/naturecareers/job/12866420/postdoctoral-fellow-position-kidney-development-injury-regeneration-and-aging-research/",
    "desc": "Based on experience",
+   "score": 0,
+   "hits": [],
+   "src": "Nature Careers"
+  },
+  {
+   "title": "Senior Research Scientist - Exosome Process development",
+   "company": "Pandorum Technologies",
+   "location": "Bangalore City, Bangalore (IN)",
+   "region": "🇮🇳 印度",
+   "type": "Academic post",
+   "level": "postdoc",
+   "date": "",
+   "url": "https://www.nature.com/naturecareers/job/12866297/senior-research-scientist-exosome-process-development/",
+   "desc": "As per industry stds",
    "score": 0,
    "hits": [],
    "src": "Nature Careers"

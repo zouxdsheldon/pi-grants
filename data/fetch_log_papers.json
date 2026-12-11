@@ -1,298 +1,291 @@
 {
- "updated": "2026-12-10 01:23",
+ "updated": "2026-12-11 04:27",
  "log": [
   {
    "source": "pubmed",
    "direction": "tdmd",
    "n": 22,
-   "seconds": 0.91,
+   "seconds": 1.32,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tdmd",
-   "n": 15,
-   "seconds": 5.78,
-   "error": null
+   "n": 0,
+   "seconds": 44.55,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "tdmd",
-   "n": 5,
-   "seconds": 9.8,
-   "error": null
+   "n": 0,
+   "seconds": 20.41,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "tdmd",
    "n": 0,
-   "seconds": 3.78,
+   "seconds": 3.81,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tdmd",
    "n": 100,
-   "seconds": 0.53,
+   "seconds": 1.34,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "ampk",
    "n": 96,
-   "seconds": 1.65,
+   "seconds": 1.89,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "ampk",
-   "n": 89,
-   "seconds": 7.28,
-   "error": null
+   "n": 0,
+   "seconds": 37.99,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "ampk",
-   "n": 5,
-   "seconds": 10.79,
-   "error": null
+   "n": 0,
+   "seconds": 43.81,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "ampk",
    "n": 0,
-   "seconds": 3.67,
+   "seconds": 3.73,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "ampk",
    "n": 100,
-   "seconds": 1.66,
+   "seconds": 0.64,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "biogenesis",
    "n": 150,
-   "seconds": 1.91,
+   "seconds": 2.93,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "biogenesis",
-   "n": 141,
-   "seconds": 18.76,
-   "error": null
+   "n": 0,
+   "seconds": 24.15,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "biogenesis",
-   "n": 25,
-   "seconds": 9.61,
-   "error": null
+   "n": 0,
+   "seconds": 26.75,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "biogenesis",
    "n": 0,
-   "seconds": 4.46,
+   "seconds": 6.88,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "biogenesis",
    "n": 100,
-   "seconds": 0.56,
+   "seconds": 0.7,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tut",
    "n": 29,
-   "seconds": 1.04,
+   "seconds": 1.4,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tut",
-   "n": 23,
-   "seconds": 8.09,
-   "error": null
+   "n": 0,
+   "seconds": 18.83,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "tut",
-   "n": 9,
-   "seconds": 8.54,
-   "error": null
+   "n": 0,
+   "seconds": 24.6,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "tut",
    "n": 0,
-   "seconds": 3.68,
+   "seconds": 3.72,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tut",
    "n": 100,
-   "seconds": 0.63,
+   "seconds": 1.52,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "mir29fib",
-   "n": 32,
-   "seconds": 1.01,
+   "n": 33,
+   "seconds": 2.12,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "mir29fib",
-   "n": 25,
-   "seconds": 0.72,
-   "error": null
+   "n": 0,
+   "seconds": 11.04,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "mir29fib",
-   "n": 3,
-   "seconds": 9.4,
-   "error": null
+   "n": 0,
+   "seconds": 37.45,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "mir29fib",
    "n": 0,
-   "seconds": 3.67,
+   "seconds": 3.73,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "mir29fib",
    "n": 100,
-   "seconds": 0.54,
+   "seconds": 1.66,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "metab",
    "n": 150,
-   "seconds": 2.36,
+   "seconds": 2.25,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "metab",
-   "n": 200,
-   "seconds": 12.97,
-   "error": null
+   "n": 0,
+   "seconds": 30.79,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "metab",
-   "n": 19,
-   "seconds": 7.89,
-   "error": null
+   "n": 0,
+   "seconds": 13.47,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "metab",
    "n": 0,
-   "seconds": 3.77,
+   "seconds": 6.33,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "metab",
    "n": 100,
-   "seconds": 1.48,
+   "seconds": 1.07,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "models",
    "n": 150,
-   "seconds": 1.91,
+   "seconds": 2.17,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "models",
-   "n": 28,
-   "seconds": 0.97,
-   "error": null
+   "n": 0,
+   "seconds": 32.38,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "models",
-   "n": 7,
-   "seconds": 9.56,
-   "error": null
+   "n": 0,
+   "seconds": 19.62,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "models",
    "n": 0,
-   "seconds": 18.81,
+   "seconds": 3.8,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "models",
    "n": 100,
-   "seconds": 0.36,
+   "seconds": 0.83,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tools",
    "n": 35,
-   "seconds": 1.02,
+   "seconds": 1.52,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tools",
-   "n": 21,
-   "seconds": 9.66,
-   "error": null
+   "n": 0,
+   "seconds": 10.81,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "epmc_ppr",
    "direction": "tools",
-   "n": 1,
-   "seconds": 0.57,
-   "error": null
+   "n": 0,
+   "seconds": 11.06,
+   "error": "HTTPError: HTTP Error 503: "
   },
   {
    "source": "arxiv",
    "direction": "tools",
    "n": 1,
-   "seconds": 3.75,
+   "seconds": 3.83,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tools",
    "n": 100,
-   "seconds": 0.88,
+   "seconds": 0.8,
    "error": null
   },
   {
    "source": "biorxiv",
-   "direction": "page180",
-   "n": 0,
-   "seconds": 29.64,
-   "error": "分页中断: TimeoutError"
-  },
-  {
-   "source": "biorxiv",
-   "direction": "scan180+cut",
-   "n": 32,
-   "seconds": 29.64,
+   "direction": "scan1800+cut",
+   "n": 489,
+   "seconds": 225.46,
    "error": null
   }
  ]
