@@ -1,74 +1,74 @@
 {
- "updated": "2026-12-15 08:37",
+ "updated": "2026-12-16 05:13",
  "log": [
   {
    "source": "pubmed",
    "direction": "tdmd",
    "n": 21,
-   "seconds": 1.13,
+   "seconds": 0.86,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tdmd",
    "n": 15,
-   "seconds": 19.01,
+   "seconds": 24.74,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tdmd",
    "n": 4,
-   "seconds": 32.73,
+   "seconds": 47.46,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tdmd",
    "n": 0,
-   "seconds": 3.77,
+   "seconds": 3.73,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tdmd",
    "n": 100,
-   "seconds": 3.61,
+   "seconds": 4.03,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "ampk",
    "n": 97,
-   "seconds": 1.45,
+   "seconds": 1.59,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "ampk",
    "n": 90,
-   "seconds": 12.61,
+   "seconds": 1.95,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "ampk",
-   "n": 5,
-   "seconds": 64.58,
-   "error": null
+   "n": 0,
+   "seconds": 87.54,
+   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
   },
   {
    "source": "arxiv",
    "direction": "ampk",
    "n": 0,
-   "seconds": 3.72,
+   "seconds": 3.77,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "ampk",
    "n": 100,
-   "seconds": 2.88,
+   "seconds": 3.89,
    "error": null
   },
   {
@@ -81,51 +81,51 @@
   {
    "source": "epmc",
    "direction": "biogenesis",
-   "n": 143,
-   "seconds": 137.84,
+   "n": 144,
+   "seconds": 22.99,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "biogenesis",
    "n": 25,
-   "seconds": 1.22,
+   "seconds": 4.55,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "biogenesis",
    "n": 0,
-   "seconds": 3.9,
+   "seconds": 3.66,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "biogenesis",
    "n": 100,
-   "seconds": 4.47,
+   "seconds": 2.67,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tut",
    "n": 29,
-   "seconds": 1.2,
+   "seconds": 0.83,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tut",
    "n": 23,
-   "seconds": 37.18,
+   "seconds": 10.17,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tut",
-   "n": 0,
-   "seconds": 86.92,
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+   "n": 11,
+   "seconds": 14.54,
+   "error": null
   },
   {
    "source": "arxiv",
@@ -138,154 +138,154 @@
    "source": "crossref",
    "direction": "tut",
    "n": 100,
-   "seconds": 5.29,
+   "seconds": 2.69,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "mir29fib",
    "n": 33,
-   "seconds": 1.35,
+   "seconds": 0.95,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "mir29fib",
    "n": 26,
-   "seconds": 44.2,
+   "seconds": 18.79,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "mir29fib",
    "n": 5,
-   "seconds": 37.46,
+   "seconds": 80.0,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "mir29fib",
    "n": 0,
-   "seconds": 3.92,
+   "seconds": 3.82,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "mir29fib",
    "n": 100,
-   "seconds": 4.5,
+   "seconds": 2.1,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "metab",
    "n": 150,
-   "seconds": 1.94,
+   "seconds": 1.77,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "metab",
    "n": 200,
-   "seconds": 69.44,
+   "seconds": 67.65,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "metab",
    "n": 19,
-   "seconds": 16.23,
+   "seconds": 7.74,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "metab",
    "n": 0,
-   "seconds": 4.19,
+   "seconds": 3.7,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "metab",
    "n": 100,
-   "seconds": 5.09,
+   "seconds": 2.62,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "models",
    "n": 150,
-   "seconds": 2.8,
+   "seconds": 1.65,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "models",
    "n": 28,
-   "seconds": 59.29,
+   "seconds": 18.06,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "models",
    "n": 7,
-   "seconds": 14.42,
+   "seconds": 28.6,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "models",
    "n": 0,
-   "seconds": 4.01,
+   "seconds": 3.68,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "models",
    "n": 100,
-   "seconds": 5.54,
+   "seconds": 2.43,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tools",
    "n": 36,
-   "seconds": 1.37,
+   "seconds": 1.08,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tools",
    "n": 22,
-   "seconds": 32.63,
+   "seconds": 72.37,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tools",
    "n": 1,
-   "seconds": 81.85,
+   "seconds": 31.24,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tools",
    "n": 1,
-   "seconds": 3.77,
+   "seconds": 3.72,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tools",
    "n": 100,
-   "seconds": 3.6,
+   "seconds": 3.72,
    "error": null
   },
   {
    "source": "biorxiv",
    "direction": "scan1800+cut",
-   "n": 503,
-   "seconds": 139.59,
+   "n": 496,
+   "seconds": 173.74,
    "error": null
   }
  ]
