@@ -4,7 +4,7 @@
   <link>https://zouxdsheldon.github.io/pi-grants/digest.html</link>
   <description>按 data/interests.json 里配置的研究方向 × 六个数据源,每日自动抓取、去重、透明打分,并标注 Hotspot / Gap / Question。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 16 Dec 2026 06:19:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 21:16:36 +0000</lastBuildDate>
   <generator>scripts/build_digest.py</generator>
   <item>
     <title>[近 7 天新发] Tissue-specific regulation of glucose and lipid metabolism by miR-29a in insulin resistance and type 2 diabetes.</title>
@@ -31,12 +31,28 @@
     <description>相关性 0.64 · high · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | mBio · 2026-12-09 | 被引 0(0.0/月)</description>
   </item>
   <item>
+    <title>[近 7 天新发] Tumor-Associated Neutrophil ExosomalmiR-10526-3p Promotes Gastric Cancer Chemoresistance via Lactylation and Autophagy.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/43194666/</link>
+    <guid isPermaLink="false">10.1111/jgh.70916</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.62 · high · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Journal of gastroenterology and hepatology · 2026-12-16 | 🕳️ Gap 原句:“Tumor-associated neutrophils (TANs) are implicated in gastric cancer progression, but whether TAN-derived exosomes transmit metabolic programs that promote chemoresistance remains unclear.”</description>
+  </item>
+  <item>
     <title>[近 7 天新发] XPO5 regulates ferroptosis via MITF-ACSL4 signaling to drive CRPC progression and serves as a druggable target.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/43020072/</link>
     <guid isPermaLink="false">10.1016/j.xcrm.2026.103169</guid>
     <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
     <description>相关性 0.59 · high · miRNA 生物发生核心机器 | Cell reports. Medicine · 2026-12-12</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Dicer-dependent microRNA cargo of Schwann cell-derived extracellular vesicles mediates their therapeutic effect on diabetic peripheral neuropathy</title>
+    <link>https://doi.org/10.3389/fncel.2026.2011283</link>
+    <guid isPermaLink="false">10.3389/fncel.2026.2011283</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+    <category>miRNA 生物发生核心机器</category>
+    <description>相关性 0.55 · high · miRNA 生物发生核心机器 | Frontiers in Cellular Neuroscience · 2026-12-16 | 被引 0(0.0/月) | 🕳️ Gap 原句:“However, whether the Dicer-dependent miRNA cargo contributes to the therapeutic effects of SC-EVs remain unclear.”</description>
   </item>
   <item>
     <title>[近 7 天新发] Cellular Senescence in Diabetic Cardiomyopathy: Mechanistic Insights and Therapeutic Perspectives.</title>
@@ -93,14 +109,6 @@
     <pubDate>Sat, 01 May 2027 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
     <description>相关性 0.44 · medium · miR-29 / 纤维化与器官重塑 | Tissue and Cell · 2027-05-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] Overexpression of LINC00472 alleviates diabetic kidney disease progression via the miR-21-5p/STAT3 axis.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/42261203/</link>
-    <guid isPermaLink="false">10.5114/aoms/170160</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.44 · medium · miR-29 / 纤维化与器官重塑 | Renal failure · 2026-12-09</description>
   </item>
   <item>
     <title>[近 7 天新发] Mesenchymal stromal cell-derived extracellular vesicles improve islet β-cell metabolic function via miRNA-mediated regulation of Ankyrin-B expression.</title>
@@ -213,6 +221,14 @@
     <pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
     <description>相关性 0.34 · medium · miRNA 生物发生核心机器 | Advanced science (Weinheim, Baden-Wurttemberg, Germany) · 2026-12-13 | 🕳️ Gap 原句:“Small RNAs are key regulators of gene expression and have been implicated in many human diseases, yet how genetic variants regulate small RNA expression and subsequently contribute to disease remains largely unknown.”</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] CrXPO5 contributes to the nucleocytoplasmic distribution of mature miRNAs in Chlamydomonas reinhardtii.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/43118521/</link>
+    <guid isPermaLink="false">10.1016/j.plaphy.2026.112023</guid>
+    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <category>miRNA 生物发生核心机器</category>
+    <description>相关性 0.33 · medium · miRNA 生物发生核心机器 | Plant physiology and biochemistry : PPB · 2026-12-26 | 🕳️ Gap 原句:“MicroRNA (miRNA) function depends on appropriate subcellular localization, but the factors that regulate miRNA nucleocytoplasmic distribution in green algae remain poorly understood.”</description>
   </item>
   <item>
     <title>[近 7 天新发] Hepatic microRNA expression profiling in rainbow trout (Oncorhynchus mykiss) fed an insect meal–based diet and implications for the regulation of lipid metabolism and detoxification pathways</title>
@@ -469,21 +485,5 @@
     <pubDate>Thu, 02 Apr 2026 08:00:00 +0000</pubDate>
     <category>AMPK / 能量应激与代谢记忆</category>
     <description>相关性 0.74 · high · AMPK / 能量应激与代谢记忆 | Discover oncology · 2026-04-02 | 被引 0(0.0/月) | ❓ 作者提出的问题:“We distinguish experimentally supported mechanisms from theoretical pathway-based intersections, discuss the translational potential of circRNAs as biomarkers, and highlight the current limitations and future research priorities.”</description>
-  </item>
-  <item>
-    <title>[❓ Question] MicroRNA Crosstalk in Metabolic Disorders: The Dual Role of miR-122 and miR-34a in NAFLD and Type 2 Diabetes.</title>
-    <link>https://europepmc.org/article/MED/42043466</link>
-    <guid isPermaLink="false">10.1007/s12033-026-01576-z</guid>
-    <pubDate>Mon, 27 Apr 2026 08:00:00 +0000</pubDate>
-    <category>AMPK / 能量应激与代谢记忆</category>
-    <description>相关性 0.69 · high · AMPK / 能量应激与代谢记忆 | Molecular biotechnology · 2026-04-27 | 被引 1(0.131/月) | ❓ 作者提出的问题:“Future research should focus on their therapeutic use and make targeted interventions to change their expression levels for disease management.”</description>
-  </item>
-  <item>
-    <title>[❓ Question] Crosstalk between microRNA and oxidative stress in ovarian cancer: diagnosis, pathogenesis and therapeutic resistance.</title>
-    <link>https://europepmc.org/articles/PMC12743700</link>
-    <guid isPermaLink="false">10.1007/s12032-025-03024-5</guid>
-    <pubDate>Sat, 27 Dec 2025 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.68 · high · miR-29 / 纤维化与器官重塑 | Medical oncology (Northwood, London, England) · 2025-12-27 | 被引 4(0.344/月) | ❓ 作者提出的问题:“Future work should integrate redox profiling with miRNA expression to personalize treatment and assess performance relative to existing modalities like PARP inhibitors.”</description>
   </item>
 </channel></rss>

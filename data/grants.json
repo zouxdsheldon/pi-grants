@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-16",
- "updated_utc": "2026-12-16T04:58:19.744992Z",
- "count": 1329,
+ "updated_utc": "2026-12-16T20:10:40.834474Z",
+ "count": 1332,
  "source": "Grants.gov Search2 API (+ detail enrichment)",
  "grants": [
   {
@@ -3159,25 +3159,6 @@
    "url": "https://www.grants.gov/search-results-detail/364352"
   },
   {
-   "id": "361526",
-   "number": "DE-FOA-0003612",
-   "title": "The Genesis Mission:  Transforming Science and Energy with AI",
-   "agency": "Office of Science",
-   "openDate": "03/17/2026",
-   "closeDate": "12/17/2026",
-   "status": "posted",
-   "days": 1,
-   "cfda": "81.049",
-   "rel": "低",
-   "career": false,
-   "ftype": "其它",
-   "amount": "16,000,000",
-   "amount_num": "16000000",
-   "n_awards": null,
-   "cit_req": false,
-   "url": "https://www.grants.gov/search-results-detail/361526"
-  },
-  {
    "id": "364008",
    "number": "W911NF-27-R-A001",
    "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
@@ -3195,6 +3176,25 @@
    "n_awards": "1",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/364008"
+  },
+  {
+   "id": "364143",
+   "number": "O-OVC-2026-172807",
+   "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
+   "agency": "Office for Victims of Crime",
+   "openDate": "10/22/2026",
+   "closeDate": "12/17/2026",
+   "status": "posted",
+   "days": 1,
+   "cfda": "16.029, 16.582",
+   "rel": "低",
+   "career": false,
+   "ftype": "合作协议",
+   "amount": "500,000",
+   "amount_num": "500000",
+   "n_awards": "2",
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/364143"
   },
   {
    "id": "364288",
@@ -3539,25 +3539,6 @@
    "url": "https://www.grants.gov/search-results-detail/360205"
   },
   {
-   "id": "363729",
-   "number": "NOAA-NMFS-SE-2027-33642",
-   "title": "SEFSC Bluefin Tuna Research Program",
-   "agency": "DOC NOAA - ERA Production",
-   "openDate": "08/27/2026",
-   "closeDate": "12/31/2026",
-   "status": "posted",
-   "days": 15,
-   "cfda": "11.058",
-   "rel": "低",
-   "career": false,
-   "ftype": "合作协议",
-   "amount": "300,000",
-   "amount_num": "300000",
-   "n_awards": "5",
-   "cit_req": false,
-   "url": "https://www.grants.gov/search-results-detail/363729"
-  },
-  {
    "id": "359996",
    "number": "NNH25ZDA001N-RRNES",
    "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
@@ -3803,25 +3784,6 @@
    "n_awards": "478",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/362846"
-  },
-  {
-   "id": "364143",
-   "number": "O-OVC-2026-172807",
-   "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
-   "agency": "Office for Victims of Crime",
-   "openDate": "10/22/2026",
-   "closeDate": "01/06/2027",
-   "status": "posted",
-   "days": 21,
-   "cfda": "16.582, 16.029",
-   "rel": "低",
-   "career": false,
-   "ftype": "合作协议",
-   "amount": "500,000",
-   "amount_num": "500000",
-   "n_awards": "2",
-   "cit_req": false,
-   "url": "https://www.grants.gov/search-results-detail/364143"
   },
   {
    "id": "364375",
@@ -4356,6 +4318,25 @@
    "url": "https://www.grants.gov/search-results-detail/364129"
   },
   {
+   "id": "363729",
+   "number": "NOAA-NMFS-SE-2027-33642",
+   "title": "SEFSC Bluefin Tuna Research Program",
+   "agency": "DOC NOAA - ERA Production",
+   "openDate": "08/27/2026",
+   "closeDate": "01/13/2027",
+   "status": "posted",
+   "days": 28,
+   "cfda": "11.058",
+   "rel": "低",
+   "career": false,
+   "ftype": "合作协议",
+   "amount": "300,000",
+   "amount_num": "300000",
+   "n_awards": "5",
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/363729"
+  },
+  {
    "id": "348260",
    "number": "23-568",
    "title": "Human Networks and Data Science (HNDS)",
@@ -4620,6 +4601,25 @@
    "n_awards": "40",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/356659"
+  },
+  {
+   "id": "364425",
+   "number": "G27AS00091",
+   "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+   "agency": "Geological Survey",
+   "openDate": "12/16/2026",
+   "closeDate": "01/18/2027",
+   "status": "posted",
+   "days": 33,
+   "cfda": "15.808",
+   "rel": "低",
+   "career": false,
+   "ftype": "合作协议",
+   "amount": "200,000",
+   "amount_num": "200000",
+   "n_awards": "1",
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/364425"
   },
   {
    "id": "355219",
@@ -5646,6 +5646,25 @@
    "n_awards": "25",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/364347"
+  },
+  {
+   "id": "364426",
+   "number": "ED-GRANT-27-014",
+   "title": "Upward Bound Program (UB)",
+   "agency": "Office of Postsecondary Education ",
+   "openDate": "12/16/2026",
+   "closeDate": "02/01/2027",
+   "status": "posted",
+   "days": 47,
+   "cfda": "84.047",
+   "rel": "低",
+   "career": false,
+   "ftype": "其它",
+   "amount": "10,000,000",
+   "amount_num": "10000000",
+   "n_awards": "800",
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/364426"
   },
   {
    "id": "328573",
@@ -6881,6 +6900,25 @@
    "n_awards": "45",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/341086"
+  },
+  {
+   "id": "364424",
+   "number": "NOAA-SEC-OED-2027-35058",
+   "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+   "agency": "DOC NOAA - ERA Production",
+   "openDate": "12/16/2026",
+   "closeDate": "03/01/2027",
+   "status": "posted",
+   "days": 75,
+   "cfda": "11.008",
+   "rel": "低",
+   "career": false,
+   "ftype": "合作协议",
+   "amount": "99,000",
+   "amount_num": "99000",
+   "n_awards": null,
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/364424"
   },
   {
    "id": "361333",
@@ -9294,6 +9332,25 @@
    "n_awards": "600",
    "cit_req": false,
    "url": "https://www.grants.gov/search-results-detail/343725"
+  },
+  {
+   "id": "361526",
+   "number": "DE-FOA-0003612",
+   "title": "The Genesis Mission:  Transforming Science and Energy with AI",
+   "agency": "Office of Science",
+   "openDate": "03/17/2026",
+   "closeDate": "09/30/2027",
+   "status": "posted",
+   "days": 288,
+   "cfda": "81.049",
+   "rel": "低",
+   "career": false,
+   "ftype": "其它",
+   "amount": "16,000,000",
+   "amount_num": "16000000",
+   "n_awards": null,
+   "cit_req": false,
+   "url": "https://www.grants.gov/search-results-detail/361526"
   },
   {
    "id": "361822",
