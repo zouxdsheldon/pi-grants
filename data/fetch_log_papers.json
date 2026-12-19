@@ -1,298 +1,291 @@
 {
- "updated": "2026-12-18 16:48",
+ "updated": "2026-12-19 16:15",
  "log": [
   {
    "source": "pubmed",
    "direction": "tdmd",
    "n": 21,
-   "seconds": 1.36,
+   "seconds": 0.8,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tdmd",
    "n": 15,
-   "seconds": 1.98,
+   "seconds": 67.46,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tdmd",
    "n": 4,
-   "seconds": 1.33,
+   "seconds": 1.22,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tdmd",
    "n": 0,
-   "seconds": 3.75,
+   "seconds": 3.71,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tdmd",
    "n": 100,
-   "seconds": 3.53,
+   "seconds": 1.23,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "ampk",
    "n": 95,
-   "seconds": 1.98,
+   "seconds": 1.31,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "ampk",
    "n": 88,
-   "seconds": 2.23,
+   "seconds": 104.56,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "ampk",
-   "n": 5,
-   "seconds": 2.82,
+   "n": 4,
+   "seconds": 0.73,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "ampk",
    "n": 0,
-   "seconds": 3.69,
+   "seconds": 3.67,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "ampk",
    "n": 100,
-   "seconds": 4.19,
+   "seconds": 1.55,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "biogenesis",
    "n": 150,
-   "seconds": 2.52,
+   "seconds": 2.15,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "biogenesis",
    "n": 143,
-   "seconds": 6.83,
+   "seconds": 334.0,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "biogenesis",
    "n": 25,
-   "seconds": 2.66,
+   "seconds": 28.12,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "biogenesis",
-   "n": 0,
-   "seconds": 3.74,
-   "error": null
-  },
-  {
-   "source": "crossref",
-   "direction": "biogenesis",
-   "n": 100,
-   "seconds": 3.69,
-   "error": null
-  },
-  {
-   "source": "pubmed",
-   "direction": "tut",
-   "n": 29,
-   "seconds": 1.35,
-   "error": null
-  },
-  {
-   "source": "epmc",
-   "direction": "tut",
-   "n": 23,
-   "seconds": 2.31,
-   "error": null
-  },
-  {
-   "source": "epmc_ppr",
-   "direction": "tut",
-   "n": 11,
-   "seconds": 2.61,
-   "error": null
-  },
-  {
-   "source": "arxiv",
-   "direction": "tut",
-   "n": 0,
-   "seconds": 3.8,
-   "error": null
-  },
-  {
-   "source": "crossref",
-   "direction": "tut",
-   "n": 100,
-   "seconds": 3.93,
-   "error": null
-  },
-  {
-   "source": "pubmed",
-   "direction": "mir29fib",
-   "n": 33,
-   "seconds": 1.67,
-   "error": null
-  },
-  {
-   "source": "epmc",
-   "direction": "mir29fib",
-   "n": 26,
-   "seconds": 3.32,
-   "error": null
-  },
-  {
-   "source": "epmc_ppr",
-   "direction": "mir29fib",
-   "n": 5,
-   "seconds": 0.95,
-   "error": null
-  },
-  {
-   "source": "arxiv",
-   "direction": "mir29fib",
-   "n": 0,
-   "seconds": 3.75,
-   "error": null
-  },
-  {
-   "source": "crossref",
-   "direction": "mir29fib",
-   "n": 100,
-   "seconds": 2.61,
-   "error": null
-  },
-  {
-   "source": "pubmed",
-   "direction": "metab",
-   "n": 150,
-   "seconds": 4.67,
-   "error": null
-  },
-  {
-   "source": "epmc",
-   "direction": "metab",
-   "n": 200,
-   "seconds": 9.4,
-   "error": null
-  },
-  {
-   "source": "epmc_ppr",
-   "direction": "metab",
-   "n": 20,
-   "seconds": 2.04,
-   "error": null
-  },
-  {
-   "source": "arxiv",
-   "direction": "metab",
-   "n": 0,
-   "seconds": 3.68,
-   "error": null
-  },
-  {
-   "source": "crossref",
-   "direction": "metab",
-   "n": 100,
-   "seconds": 4.32,
-   "error": null
-  },
-  {
-   "source": "pubmed",
-   "direction": "models",
-   "n": 150,
-   "seconds": 2.27,
-   "error": null
-  },
-  {
-   "source": "epmc",
-   "direction": "models",
-   "n": 28,
-   "seconds": 3.02,
-   "error": null
-  },
-  {
-   "source": "epmc_ppr",
-   "direction": "models",
-   "n": 7,
-   "seconds": 1.64,
-   "error": null
-  },
-  {
-   "source": "arxiv",
-   "direction": "models",
    "n": 0,
    "seconds": 3.73,
    "error": null
   },
   {
    "source": "crossref",
+   "direction": "biogenesis",
+   "n": 100,
+   "seconds": 1.92,
+   "error": null
+  },
+  {
+   "source": "pubmed",
+   "direction": "tut",
+   "n": 29,
+   "seconds": 1.09,
+   "error": null
+  },
+  {
+   "source": "epmc",
+   "direction": "tut",
+   "n": 23,
+   "seconds": 39.88,
+   "error": null
+  },
+  {
+   "source": "epmc_ppr",
+   "direction": "tut",
+   "n": 11,
+   "seconds": 12.44,
+   "error": null
+  },
+  {
+   "source": "arxiv",
+   "direction": "tut",
+   "n": 0,
+   "seconds": 3.64,
+   "error": null
+  },
+  {
+   "source": "crossref",
+   "direction": "tut",
+   "n": 100,
+   "seconds": 1.48,
+   "error": null
+  },
+  {
+   "source": "pubmed",
+   "direction": "mir29fib",
+   "n": 33,
+   "seconds": 1.04,
+   "error": null
+  },
+  {
+   "source": "epmc",
+   "direction": "mir29fib",
+   "n": 26,
+   "seconds": 95.25,
+   "error": null
+  },
+  {
+   "source": "epmc_ppr",
+   "direction": "mir29fib",
+   "n": 5,
+   "seconds": 12.58,
+   "error": null
+  },
+  {
+   "source": "arxiv",
+   "direction": "mir29fib",
+   "n": 0,
+   "seconds": 3.65,
+   "error": null
+  },
+  {
+   "source": "crossref",
+   "direction": "mir29fib",
+   "n": 100,
+   "seconds": 1.2,
+   "error": null
+  },
+  {
+   "source": "pubmed",
+   "direction": "metab",
+   "n": 150,
+   "seconds": 1.85,
+   "error": null
+  },
+  {
+   "source": "epmc",
+   "direction": "metab",
+   "n": 200,
+   "seconds": 796.91,
+   "error": null
+  },
+  {
+   "source": "epmc_ppr",
+   "direction": "metab",
+   "n": 20,
+   "seconds": 1.22,
+   "error": null
+  },
+  {
+   "source": "arxiv",
+   "direction": "metab",
+   "n": 0,
+   "seconds": 3.73,
+   "error": null
+  },
+  {
+   "source": "crossref",
+   "direction": "metab",
+   "n": 100,
+   "seconds": 2.94,
+   "error": null
+  },
+  {
+   "source": "pubmed",
+   "direction": "models",
+   "n": 150,
+   "seconds": 2.03,
+   "error": null
+  },
+  {
+   "source": "epmc",
+   "direction": "models",
+   "n": 27,
+   "seconds": 75.36,
+   "error": null
+  },
+  {
+   "source": "epmc_ppr",
+   "direction": "models",
+   "n": 7,
+   "seconds": 1.18,
+   "error": null
+  },
+  {
+   "source": "arxiv",
+   "direction": "models",
+   "n": 0,
+   "seconds": 3.75,
+   "error": null
+  },
+  {
+   "source": "crossref",
    "direction": "models",
    "n": 100,
-   "seconds": 3.56,
+   "seconds": 1.19,
    "error": null
   },
   {
    "source": "pubmed",
    "direction": "tools",
-   "n": 36,
-   "seconds": 1.52,
+   "n": 37,
+   "seconds": 0.99,
    "error": null
   },
   {
    "source": "epmc",
    "direction": "tools",
-   "n": 22,
-   "seconds": 3.2,
+   "n": 23,
+   "seconds": 66.82,
    "error": null
   },
   {
    "source": "epmc_ppr",
    "direction": "tools",
-   "n": 1,
-   "seconds": 0.68,
+   "n": 2,
+   "seconds": 13.35,
    "error": null
   },
   {
    "source": "arxiv",
    "direction": "tools",
    "n": 1,
-   "seconds": 3.72,
+   "seconds": 3.68,
    "error": null
   },
   {
    "source": "crossref",
    "direction": "tools",
    "n": 100,
-   "seconds": 4.05,
+   "seconds": 1.42,
    "error": null
   },
   {
    "source": "biorxiv",
-   "direction": "page30",
-   "n": 0,
-   "seconds": 17.64,
-   "error": "分页中断: TimeoutError"
-  },
-  {
-   "source": "biorxiv",
-   "direction": "scan30+cut",
-   "n": 7,
-   "seconds": 17.64,
+   "direction": "scan1800+cut",
+   "n": 483,
+   "seconds": 143.09,
    "error": null
   }
  ]
