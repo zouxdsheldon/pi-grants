@@ -4,7 +4,7 @@
   <link>https://zouxdsheldon.github.io/pi-grants/digest.html</link>
   <description>按 data/interests.json 里配置的研究方向 × 六个数据源,每日自动抓取、去重、透明打分,并标注 Hotspot / Gap / Question。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:01:33 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:59:45 +0000</lastBuildDate>
   <generator>scripts/build_digest.py</generator>
   <item>
     <title>[近 7 天新发] Tissue-specific regulation of glucose and lipid metabolism by miR-29a in insulin resistance and type 2 diabetes.</title>
@@ -15,20 +15,20 @@
     <description>相关性 0.84 · high · miR-29 / 纤维化与器官重塑 | American journal of physiology. Endocrinology and metabolism · 2027-01-02 | 🕳️ Gap 原句:“We further examine miR-29a as a mediator of interorgan communication through extracellular vesicles, its responsiveness to exercise, and its emerging value as a biomarker and therapeutic target, while also highlighting unresolved contradictions and translational hurdles.”</description>
   </item>
   <item>
+    <title>[近 7 天新发] An expanded view of miRNA regulation: a miR-93-5p-ATXN1-miR-20a-5p chain reveals target-directed degradation as a mechanism of miRNA cross-modulation.</title>
+    <link>https://europepmc.org/article/MED/43228558</link>
+    <guid isPermaLink="false">10.1261/rna.080690.125</guid>
+    <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
+    <description>相关性 0.77 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | RNA (New York, N.Y.) · 2026-12-22 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
     <title>[近 7 天新发] Dysregulation of TUT4/7 Alters AKT1 Signalling in Epithelial Ovarian Cancer Metastatic Behaviour</title>
     <link>https://doi.org/10.3390/ijms272411460</link>
     <guid isPermaLink="false">10.3390/ijms272411460</guid>
     <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
     <category>TUT4/7 尿苷化与 miRNA/mRNA 命运</category>
     <description>相关性 0.75 · high · TUT4/7 尿苷化与 miRNA/mRNA 命运 | International Journal of Molecular Sciences · 2026-12-17 | 被引 0(0.0/月) | 🕳️ Gap 原句:“AKT1 activity regulates epithelial ovarian cancer (EOC) metastatic behaviour, but how AKT1 phosphorylation is regulated remains unresolved.”</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] MicroRNA Core Machinery Maintains Mitochondrial Integrity to Empower Cancer Escape from NK-cell Cytotoxicity</title>
-    <link>https://doi.org/10.1158/2326-6066.cir-26-0559</link>
-    <guid isPermaLink="false">10.1158/2326-6066.cir-26-0559</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.73 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Cancer Immunology Research · 2026-12-15 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Tumor-Associated Neutrophil ExosomalmiR-10526-3p Promotes Gastric Cancer Chemoresistance via Lactylation and Autophagy.</title>
@@ -71,14 +71,6 @@
     <description>相关性 0.55 · medium · miR-29 / 纤维化与器官重塑 | Cardiovascular drugs and therapy · 2026-12-28</description>
   </item>
   <item>
-    <title>[近 7 天新发] Retraction of: MicroRNA 27b promotes cardiac fibrosis by targeting the FBW7/Snail pathway.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43203964/</link>
-    <guid isPermaLink="false">10.18632/aging.206455</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.54 · medium · miR-29 / 纤维化与器官重塑 | Aging · 2026-12-15</description>
-  </item>
-  <item>
     <title>[近 7 天新发] MicroRNA-9-5p targets ELAVL1 to regulate NLRP3 inflammasome activation and cardiomyocyte pyroptosis in diabetic hypoglycemic myocardial injury.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/42998861/</link>
     <guid isPermaLink="false">10.1016/j.abb.2026.111055</guid>
@@ -95,28 +87,20 @@
     <description>相关性 0.53 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Biochemistry and Biophysics Reports · 2027-03-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Circulating microRNAs as diagnostic biomarkers and pathogenic mediators in type 2 diabetic retinopathy: a systematic review.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/42455341/</link>
-    <guid isPermaLink="false">10.3389/fgene.2019.00478</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-    <category>类器官 / 碱基与先导编辑工具</category>
-    <description>相关性 0.52 · medium · 类器官 / 碱基与先导编辑工具 | Acta diabetologica · 2026-12-15</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] Design, Synthesis, and Antitumor Activity Evaluation of 2-Indolylthiazole-5-Carboxylic Acid Derivatives Targeting TRBP-Mediated mRNA Stability.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43226208/</link>
-    <guid isPermaLink="false">10.1021/acs.jmedchem.6c03037</guid>
-    <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
-    <category>miRNA 生物发生核心机器</category>
-    <description>相关性 0.50 · medium · miRNA 生物发生核心机器 | Journal of medicinal chemistry · 2026-12-22</description>
-  </item>
-  <item>
     <title>[近 7 天新发] Exonuclease III-Proofread high-fidelity primer exchange reaction enables ultrasensitive analysis of prostate cancer MicroRNA</title>
     <link>https://doi.org/10.1016/j.bios.2026.119288</link>
     <guid isPermaLink="false">10.1016/j.bios.2026.119288</guid>
     <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
     <category>TUT4/7 尿苷化与 miRNA/mRNA 命运</category>
     <description>相关性 0.50 · medium · TUT4/7 尿苷化与 miRNA/mRNA 命运 | Biosensors and Bioelectronics · 2027-01-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Design, Synthesis, and Antitumor Activity Evaluation of 2-Indolylthiazole-5-Carboxylic Acid Derivatives Targeting TRBP-Mediated mRNA Stability.</title>
+    <link>https://europepmc.org/article/MED/43226208</link>
+    <guid isPermaLink="false">10.1021/acs.jmedchem.6c03037</guid>
+    <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+    <category>miRNA 生物发生核心机器</category>
+    <description>相关性 0.50 · medium · miRNA 生物发生核心机器 | Journal of medicinal chemistry · 2026-12-22 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Multi-omics integration uncovers convergent gene-regulatory alterations across ubiquitin-proteasome system-associated neurodevelopmental disorders</title>
@@ -252,15 +236,7 @@
     <guid isPermaLink="false">10.1016/j.bios.2026.119298</guid>
     <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
     <category>类器官 / 碱基与先导编辑工具</category>
-    <description>相关性 0.34 · medium · 类器官 / 碱基与先导编辑工具 | Biosensors and Bioelectronics · 2027-01-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] Nuciferine modulates pulmonary metabolic remodeling in bleomycin-induced pulmonary fibrosis</title>
-    <link>https://doi.org/10.1016/j.compbiolchem.2026.109640</link>
-    <guid isPermaLink="false">10.1016/j.compbiolchem.2026.109640</guid>
-    <pubDate>Thu, 01 Apr 2027 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.34 · medium · miR-29 / 纤维化与器官重塑 | Computational Biology and Chemistry · 2027-04-01 | 被引 0(0.0/月)</description>
+    <description>相关性 0.35 · medium · 类器官 / 碱基与先导编辑工具 | Biosensors and Bioelectronics · 2027-01-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Organ-Confined Macrophage Aging Drives Cardiac Fibrosis and Depends on miR-27.</title>
@@ -269,6 +245,14 @@
     <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
     <description>相关性 0.34 · medium · miR-29 / 纤维化与器官重塑 | Circulation research · 2026-12-21 | 🕳️ Gap 原句:“Whether persistent organ-level stress can drive macrophage aging beyond what is explained by chronological age, and whether such aging arises locally rather than through recruitment of preaged circulating cells, remains unknown.”</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Nuciferine modulates pulmonary metabolic remodeling in bleomycin-induced pulmonary fibrosis</title>
+    <link>https://doi.org/10.1016/j.compbiolchem.2026.109640</link>
+    <guid isPermaLink="false">10.1016/j.compbiolchem.2026.109640</guid>
+    <pubDate>Thu, 01 Apr 2027 08:00:00 +0000</pubDate>
+    <category>miR-29 / 纤维化与器官重塑</category>
+    <description>相关性 0.34 · medium · miR-29 / 纤维化与器官重塑 | Computational Biology and Chemistry · 2027-04-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Loss of Cardioprotective microRNA Pool Characterizes End-Stage Anthracycline-Induced Cardiomyopathy</title>
@@ -303,20 +287,20 @@
     <description>相关性 0.33 · medium · AMPK / 能量应激与代谢记忆 | Cancer letters · 2027-01-05</description>
   </item>
   <item>
-    <title>[近 7 天新发] [Expression of Concern] MicroRNA‑200a and microRNA‑141 have a synergetic effect on the suppression of epithelial‑mesenchymal transition in liver cancer by targeting STAT4</title>
-    <link>https://doi.org/10.3892/ol.2026.16002</link>
-    <guid isPermaLink="false">10.3892/ol.2026.16002</guid>
-    <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.33 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Oncology Letters · 2026-12-21 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
     <title>[近 7 天新发] MicroRNA 601 enriches Akkermansia muciniphila and ameliorates dextran sulfate sodium-induced colitis in male mice</title>
     <link>https://doi.org/10.1038/s41522-026-01216-z</link>
     <guid isPermaLink="false">10.1038/s41522-026-01216-z</guid>
     <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
     <description>相关性 0.33 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | npj Biofilms and Microbiomes · 2026-12-21 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] [Expression of Concern] MicroRNA‑200a and microRNA‑141 have a synergetic effect on the suppression of epithelial‑mesenchymal transition in liver cancer by targeting STAT4</title>
+    <link>https://doi.org/10.3892/ol.2026.16002</link>
+    <guid isPermaLink="false">10.3892/ol.2026.16002</guid>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
+    <description>相关性 0.33 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Oncology Letters · 2026-12-21 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Paired MicroRNA –Metabolite Analysis Identifies an Association Between miR ‐200a‐3p and Amino Sugar/ UDP ‐ GlcNAc Metabolism in Biliary Tract Cancer</title>
@@ -327,12 +311,28 @@
     <description>相关性 0.32 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Journal of Hepato-Biliary-Pancreatic Sciences · 2026-12-18 | 被引 0(0.0/月) | 🕳️ Gap 原句:“ABSTRACT Background/Purpose The relationship between microRNA (miRNA) remodeling and tumor‐associated metabolic changes in biliary tract cancer (BTC) remains unknown.”</description>
   </item>
   <item>
+    <title>[近 7 天新发] SERS based detection of cholesterol levels assisted with machine learning tools using silver nanoparticles as a substrate</title>
+    <link>https://doi.org/10.1016/j.saa.2026.129311</link>
+    <guid isPermaLink="false">10.1016/j.saa.2026.129311</guid>
+    <pubDate>Mon, 01 Mar 2027 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.32 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy · 2027-03-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Schistosomiasis-associated liver fibrosis: linking One Health transmission surveillance with morbidity assessment, action and target discovery</title>
+    <link>https://doi.org/10.1016/j.onehlt.2026.101707</link>
+    <guid isPermaLink="false">10.1016/j.onehlt.2026.101707</guid>
+    <pubDate>Tue, 01 Jun 2027 08:00:00 +0000</pubDate>
+    <category>miR-29 / 纤维化与器官重塑</category>
+    <description>相关性 0.32 · medium · miR-29 / 纤维化与器官重塑 | One Health · 2027-06-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
     <title>[🔥 Hotspot] The E3 ubiquitin ligase mechanism specifying target-directed microRNA degradation.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/41542392/</link>
     <guid isPermaLink="false">10.1101/2024.12.05.627081</guid>
     <pubDate>Mon, 05 Jan 2026 08:00:00 +0000</pubDate>
     <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.94 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | bioRxiv : the preprint server for biology · 2026-01-05 | 被引 14(1.214/月)</description>
+    <description>相关性 0.94 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | bioRxiv : the preprint server for biology · 2026-01-05 | 被引 14(1.211/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Beta cell microRNAs function as molecular hubs of type 1 diabetes pathogenesis and as biomarkers of diabetes risk.</title>
@@ -340,7 +340,7 @@
     <guid isPermaLink="false">10.1007/s00125-026-06720-7</guid>
     <pubDate>Tue, 21 Apr 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.73 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetologia · 2026-04-21 | 被引 10(1.242/月)</description>
+    <description>相关性 0.73 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetologia · 2026-04-21 | 被引 10(1.237/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Inflammatory networks between adipose tissue, liver and pancreatic islets in type 2 diabetes.</title>
@@ -348,7 +348,7 @@
     <guid isPermaLink="false">10.3390/ijms27010420</guid>
     <pubDate>Mon, 03 Aug 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.58 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Human genomics · 2026-08-03 | 被引 6(1.295/月)</description>
+    <description>相关性 0.58 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Human genomics · 2026-08-03 | 被引 6(1.286/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Investigating the Role of microRNA in Host-Influenza A and Other Respiratory RNA Virus Interactions.</title>
@@ -356,7 +356,7 @@
     <guid isPermaLink="false">10.3390/pathogens15090889</guid>
     <pubDate>Tue, 25 Aug 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
-    <description>相关性 0.53 · medium · miRNA 生物发生核心机器 | Pathogens (Basel, Switzerland) · 2026-08-25 | 被引 25(6.395/月)</description>
+    <description>相关性 0.53 · medium · miRNA 生物发生核心机器 | Pathogens (Basel, Switzerland) · 2026-08-25 | 被引 25(6.342/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Training Load Oscillation and Epigenetic Plasticity: Molecular Pathways Connecting Energy Metabolism and Athletic Personality.</title>
@@ -364,7 +364,7 @@
     <guid isPermaLink="false">10.3390/ijms27020792</guid>
     <pubDate>Tue, 13 Jan 2026 08:00:00 +0000</pubDate>
     <category>AMPK / 能量应激与代谢记忆</category>
-    <description>相关性 0.47 · medium · AMPK / 能量应激与代谢记忆 | International journal of molecular sciences · 2026-01-13 | 被引 15(1.331/月)</description>
+    <description>相关性 0.47 · medium · AMPK / 能量应激与代谢记忆 | International journal of molecular sciences · 2026-01-13 | 被引 15(1.327/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Endothelial-to-Mesenchymal Transition in Health and Disease: Molecular Insights and Therapeutic Implications.</title>
@@ -372,7 +372,7 @@
     <guid isPermaLink="false">10.3390/ijms262311724</guid>
     <pubDate>Wed, 03 Dec 2025 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.41 · medium · miR-29 / 纤维化与器官重塑 | International journal of molecular sciences · 2025-12-03 | 被引 14(1.11/月)</description>
+    <description>相关性 0.41 · medium · miR-29 / 纤维化与器官重塑 | International journal of molecular sciences · 2025-12-03 | 被引 14(1.107/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Systematic identification of germ granule proteins reveals specialized roles in RNAi and small RNA inheritance.</title>
@@ -380,7 +380,7 @@
     <guid isPermaLink="false">10.1101/gad.353482.125</guid>
     <pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
-    <description>相关性 0.39 · medium · miRNA 生物发生核心机器 | Genes &amp; development · 2026-08-26 | 被引 5(1.29/月)</description>
+    <description>相关性 0.39 · medium · miRNA 生物发生核心机器 | Genes &amp; development · 2026-08-26 | 被引 5(1.279/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] MicroRNA ‐mediated regulation of a trehalose transporter gene involved in heat resistance in the bird cherry‐oat aphid, Rhopalosiphum padi</title>
