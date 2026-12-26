@@ -4,8 +4,16 @@
   <link>https://zouxdsheldon.github.io/pi-grants/digest.html</link>
   <description>按 data/interests.json 里配置的研究方向 × 六个数据源,每日自动抓取、去重、透明打分,并标注 Hotspot / Gap / Question。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 25 Dec 2026 17:42:32 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 17:00:18 +0000</lastBuildDate>
   <generator>scripts/build_digest.py</generator>
+  <item>
+    <title>[近 7 天新发] Recent Advances in Non-Coding RNA Research in the Cardiovascular Field.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/43242241/</link>
+    <guid isPermaLink="false">10.1093/jb/mvag112</guid>
+    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.89 · high · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Journal of biochemistry · 2026-12-26</description>
+  </item>
   <item>
     <title>[近 7 天新发] Tissue-specific regulation of glucose and lipid metabolism by miR-29a in insulin resistance and type 2 diabetes.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/42968696/</link>
@@ -52,7 +60,7 @@
     <guid isPermaLink="false">10.1136/gutjnl-2026-339215</guid>
     <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.55 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Gut · 2026-12-21 | 🕳️ Gap 原句:“Islet preservation has long been observed in patients with pancreatitis; however, the mechanism underlying this phenomenon remains elusive.”</description>
+    <description>相关性 0.55 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Gut · 2026-12-21 | 🕳️ Gap 原句:“Islet preservation has long been observed in patients with pancreatitis; however, the mechanism underlying this phenomenon remains elusive.”</description>
   </item>
   <item>
     <title>[近 7 天新发] Cellular Senescence in Diabetic Cardiomyopathy: Mechanistic Insights and Therapeutic Perspectives.</title>
@@ -61,6 +69,14 @@
     <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
     <description>相关性 0.55 · medium · miR-29 / 纤维化与器官重塑 | Cardiovascular drugs and therapy · 2026-12-28</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Primate‐Specific microRNA‐1202 Regulates Dopaminergic Neurogenesis by Targeting APC2 and Modulates Wnt/β‐Catenin Signaling Pathway in Midbrain Organoid</title>
+    <link>https://doi.org/10.1002/advs.79399</link>
+    <guid isPermaLink="false">10.1002/advs.79399</guid>
+    <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+    <category>类器官 / 碱基与先导编辑工具</category>
+    <description>相关性 0.54 · medium · 类器官 / 碱基与先导编辑工具 | Advanced Science · 2026-12-25 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] MicroRNA-9-5p targets ELAVL1 to regulate NLRP3 inflammasome activation and cardiomyocyte pyroptosis in diabetic hypoglycemic myocardial injury.</title>
@@ -135,20 +151,20 @@
     <description>相关性 0.43 · medium · miR-29 / 纤维化与器官重塑 | Tissue and Cell · 2027-05-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Mesenchymal stromal cell-derived extracellular vesicles improve islet β-cell metabolic function via miRNA-mediated regulation of Ankyrin-B expression.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/42928449/</link>
-    <guid isPermaLink="false">10.18129/b9.bioc.mirnatap</guid>
-    <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
-    <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.41 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetic medicine : a journal of the British Diabetic Association · 2026-12-25</description>
-  </item>
-  <item>
     <title>[近 7 天新发] Circulating Micro Ribonucleic Acids Biomarkers Associated with Type 2 Diabetes Mellitus: A PRISMA 2020 Systematic Review and Quantitative Meta-analysis.</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/43208633/</link>
     <guid isPermaLink="false">10.1007/s00592-010-0226-0</guid>
     <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
     <description>相关性 0.41 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Saudi medical journal · 2026-12-24</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Mesenchymal stromal cell-derived extracellular vesicles improve islet β-cell metabolic function via miRNA-mediated regulation of Ankyrin-B expression.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/42928449/</link>
+    <guid isPermaLink="false">10.18129/b9.bioc.mirnatap</guid>
+    <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+    <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
+    <description>相关性 0.41 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetic medicine : a journal of the British Diabetic Association · 2026-12-25</description>
   </item>
   <item>
     <title>[近 7 天新发] Sodium alginate modulates lactate metabolism to improve glucose homeostasis, muscle nutritional properties and volatile flavor in high-carbohydrate-fed Micropterus salmoides</title>
@@ -181,14 +197,6 @@
     <pubDate>Tue, 12 Jan 2027 08:00:00 +0000</pubDate>
     <category>类器官 / 碱基与先导编辑工具</category>
     <description>相关性 0.37 · medium · 类器官 / 碱基与先导编辑工具 | Journal of diabetes and its complications · 2027-01-12 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
-    <title>[近 7 天新发] LncRNA NR2F1-AS1 serves as a diagnostic biomarker for diabetic peripheral neuropathy and promotes disease progression by regulating miR-150-5p.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/42759670/</link>
-    <guid isPermaLink="false">10.1016/j.mcp.2026.102088</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-    <category>类器官 / 碱基与先导编辑工具</category>
-    <description>相关性 0.37 · medium · 类器官 / 碱基与先导编辑工具 | Molecular and cellular probes · 2026-12-18</description>
   </item>
   <item>
     <title>[近 7 天新发] Metformin preserves hippocampal and prefrontal synaptic integrity in rats with spinal cord injury: SIRT1 induction and microRNA modulation</title>
@@ -239,14 +247,6 @@
     <description>相关性 0.34 · medium · miR-29 / 纤维化与器官重塑 | JACC: Advances · 2027-01-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Arecoline induced epigenetic regulation of miR-378a-5p/CPT1A-mediated lipid droplet metabolism in oral squamous cell carcinoma.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/43212589/</link>
-    <guid isPermaLink="false">10.1186/s13148-019-0806-y</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
-    <description>相关性 0.34 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Journal of experimental &amp; clinical cancer research : CR · 2026-12-18 | ❓ 作者提出的问题:“However, how microRNAs (miRNAs) regulate CPT1A-mediated lipid droplets (LDs) lipolysis remains to be elucidated.”</description>
-  </item>
-  <item>
     <title>[近 7 天新发] Hepatic microRNA expression profiling in rainbow trout (Oncorhynchus mykiss) fed an insect meal–based diet and implications for the regulation of lipid metabolism and detoxification pathways</title>
     <link>https://doi.org/10.1016/j.cbd.2026.102090</link>
     <guid isPermaLink="false">10.1016/j.cbd.2026.102090</guid>
@@ -263,14 +263,6 @@
     <description>相关性 0.33 · medium · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | npj Biofilms and Microbiomes · 2026-12-21 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] The metabolic dependency on GLUT3 mediates smoking-induced NSCLC progression.</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/42982409/</link>
-    <guid isPermaLink="false">10.1016/j.canlet.2026.218945</guid>
-    <pubDate>Tue, 05 Jan 2027 08:00:00 +0000</pubDate>
-    <category>AMPK / 能量应激与代谢记忆</category>
-    <description>相关性 0.33 · medium · AMPK / 能量应激与代谢记忆 | Cancer letters · 2027-01-05</description>
-  </item>
-  <item>
     <title>[近 7 天新发] [Expression of Concern] MicroRNA‑200a and microRNA‑141 have a synergetic effect on the suppression of epithelial‑mesenchymal transition in liver cancer by targeting STAT4</title>
     <link>https://doi.org/10.3892/ol.2026.16002</link>
     <guid isPermaLink="false">10.3892/ol.2026.16002</guid>
@@ -279,12 +271,12 @@
     <description>相关性 0.33 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Oncology Letters · 2026-12-21 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Paired MicroRNA –Metabolite Analysis Identifies an Association Between miR ‐200a‐3p and Amino Sugar/ UDP ‐ GlcNAc Metabolism in Biliary Tract Cancer</title>
-    <link>https://doi.org/10.1002/jhbp.70244</link>
-    <guid isPermaLink="false">10.1002/jhbp.70244</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.32 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Journal of Hepato-Biliary-Pancreatic Sciences · 2026-12-18 | 被引 0(0.0/月) | 🕳️ Gap 原句:“ABSTRACT Background/Purpose The relationship between microRNA (miRNA) remodeling and tumor‐associated metabolic changes in biliary tract cancer (BTC) remains unknown.”</description>
+    <title>[近 7 天新发] The metabolic dependency on GLUT3 mediates smoking-induced NSCLC progression.</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/42982409/</link>
+    <guid isPermaLink="false">10.1016/j.canlet.2026.218945</guid>
+    <pubDate>Tue, 05 Jan 2027 08:00:00 +0000</pubDate>
+    <category>AMPK / 能量应激与代谢记忆</category>
+    <description>相关性 0.33 · medium · AMPK / 能量应激与代谢记忆 | Cancer letters · 2027-01-05</description>
   </item>
   <item>
     <title>[近 7 天新发] Plaur-miR1, a microRNA encoded by the urokinase receptor gene, as a stimulator of endothelial cell proliferation</title>
@@ -295,14 +287,6 @@
     <description>相关性 0.32 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Регенерация органов и тканей · 2026-12-24 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] SERS based detection of cholesterol levels assisted with machine learning tools using silver nanoparticles as a substrate</title>
-    <link>https://doi.org/10.1016/j.saa.2026.129311</link>
-    <guid isPermaLink="false">10.1016/j.saa.2026.129311</guid>
-    <pubDate>Mon, 01 Mar 2027 08:00:00 +0000</pubDate>
-    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
-    <description>相关性 0.32 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy · 2027-03-01 | 被引 0(0.0/月)</description>
-  </item>
-  <item>
     <title>[近 7 天新发] MicroRNA biomarkers of treatment response in locally advanced rectal cancer: from conventional chemoradiotherapy to total neoadjuvant therapy</title>
     <link>https://doi.org/10.1080/14737159.2026.2784130</link>
     <guid isPermaLink="false">10.1080/14737159.2026.2784130</guid>
@@ -311,12 +295,12 @@
     <description>相关性 0.32 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Expert Review of Molecular Diagnostics · 2026-12-24 | 被引 0(0.0/月)</description>
   </item>
   <item>
-    <title>[近 7 天新发] Mechanistic effects of cholesterol content in model cell membranes on interactions of the amphiphilic beta-blocker drug propranolol hydrochloride</title>
-    <link>https://doi.org/10.1016/j.jcis.2026.142011</link>
-    <guid isPermaLink="false">10.1016/j.jcis.2026.142011</guid>
-    <pubDate>Thu, 01 Apr 2027 08:00:00 +0000</pubDate>
+    <title>[近 7 天新发] SERS based detection of cholesterol levels assisted with machine learning tools using silver nanoparticles as a substrate</title>
+    <link>https://doi.org/10.1016/j.saa.2026.129311</link>
+    <guid isPermaLink="false">10.1016/j.saa.2026.129311</guid>
+    <pubDate>Mon, 01 Mar 2027 08:00:00 +0000</pubDate>
     <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
-    <description>相关性 0.32 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Journal of Colloid and Interface Science · 2027-04-01 | 被引 0(0.0/月)</description>
+    <description>相关性 0.32 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy · 2027-03-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
     <title>[近 7 天新发] Schistosomiasis-associated liver fibrosis: linking One Health transmission surveillance with morbidity assessment, action and target discovery</title>
@@ -327,12 +311,28 @@
     <description>相关性 0.32 · medium · miR-29 / 纤维化与器官重塑 | One Health · 2027-06-01 | 被引 0(0.0/月)</description>
   </item>
   <item>
+    <title>[近 7 天新发] Mechanistic effects of cholesterol content in model cell membranes on interactions of the amphiphilic beta-blocker drug propranolol hydrochloride</title>
+    <link>https://doi.org/10.1016/j.jcis.2026.142011</link>
+    <guid isPermaLink="false">10.1016/j.jcis.2026.142011</guid>
+    <pubDate>Thu, 01 Apr 2027 08:00:00 +0000</pubDate>
+    <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
+    <description>相关性 0.32 · medium · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Journal of Colloid and Interface Science · 2027-04-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
+    <title>[近 7 天新发] Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: Differential expression and exploratory associations with renal Doppler indices and proteinuria</title>
+    <link>https://doi.org/10.1016/j.tvjl.2026.106983</link>
+    <guid isPermaLink="false">10.1016/j.tvjl.2026.106983</guid>
+    <pubDate>Mon, 01 Feb 2027 08:00:00 +0000</pubDate>
+    <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
+    <description>相关性 0.32 · medium · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | The Veterinary Journal · 2027-02-01 | 被引 0(0.0/月)</description>
+  </item>
+  <item>
     <title>[🔥 Hotspot] Beta cell microRNAs function as molecular hubs of type 1 diabetes pathogenesis and as biomarkers of diabetes risk.</title>
     <link>https://europepmc.org/articles/PMC13236762</link>
     <guid isPermaLink="false">10.1007/s00125-026-06720-7</guid>
     <pubDate>Tue, 21 Apr 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.73 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetologia · 2026-04-21 | 被引 10(1.227/月)</description>
+    <description>相关性 0.73 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Diabetologia · 2026-04-21 | 被引 10(1.222/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Inflammatory networks between adipose tissue, liver and pancreatic islets in type 2 diabetes.</title>
@@ -340,7 +340,7 @@
     <guid isPermaLink="false">10.3390/ijms27010420</guid>
     <pubDate>Mon, 03 Aug 2026 08:00:00 +0000</pubDate>
     <category>疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI</category>
-    <description>相关性 0.58 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Human genomics · 2026-08-03 | 被引 6(1.268/月)</description>
+    <description>相关性 0.58 · high · 疾病模型:T2D 猪 / DMD / IBD / 胃癌 MSI | Human genomics · 2026-08-03 | 被引 6(1.26/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Investigating the Role of microRNA in Host-Influenza A and Other Respiratory RNA Virus Interactions.</title>
@@ -348,7 +348,7 @@
     <guid isPermaLink="false">10.3390/pathogens15090889</guid>
     <pubDate>Tue, 25 Aug 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
-    <description>相关性 0.53 · medium · miRNA 生物发生核心机器 | Pathogens (Basel, Switzerland) · 2026-08-25 | 被引 25(6.238/月)</description>
+    <description>相关性 0.53 · medium · miRNA 生物发生核心机器 | Pathogens (Basel, Switzerland) · 2026-08-25 | 被引 25(6.187/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Training Load Oscillation and Epigenetic Plasticity: Molecular Pathways Connecting Energy Metabolism and Athletic Personality.</title>
@@ -356,7 +356,7 @@
     <guid isPermaLink="false">10.3390/ijms27020792</guid>
     <pubDate>Tue, 13 Jan 2026 08:00:00 +0000</pubDate>
     <category>AMPK / 能量应激与代谢记忆</category>
-    <description>相关性 0.47 · medium · AMPK / 能量应激与代谢记忆 | International journal of molecular sciences · 2026-01-13 | 被引 15(1.32/月)</description>
+    <description>相关性 0.47 · medium · AMPK / 能量应激与代谢记忆 | International journal of molecular sciences · 2026-01-13 | 被引 15(1.316/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Endothelial-to-Mesenchymal Transition in Health and Disease: Molecular Insights and Therapeutic Implications.</title>
@@ -364,7 +364,7 @@
     <guid isPermaLink="false">10.3390/ijms262311724</guid>
     <pubDate>Wed, 03 Dec 2025 08:00:00 +0000</pubDate>
     <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.41 · medium · miR-29 / 纤维化与器官重塑 | International journal of molecular sciences · 2025-12-03 | 被引 14(1.101/月)</description>
+    <description>相关性 0.41 · medium · miR-29 / 纤维化与器官重塑 | International journal of molecular sciences · 2025-12-03 | 被引 14(1.098/月)</description>
   </item>
   <item>
     <title>[🔥 Hotspot] Systematic identification of germ granule proteins reveals specialized roles in RNAi and small RNA inheritance.</title>
@@ -372,7 +372,15 @@
     <guid isPermaLink="false">10.1101/gad.353482.125</guid>
     <pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
     <category>miRNA 生物发生核心机器</category>
-    <description>相关性 0.39 · medium · miRNA 生物发生核心机器 | Genes &amp; development · 2026-08-26 | 被引 5(1.258/月)</description>
+    <description>相关性 0.39 · medium · miRNA 生物发生核心机器 | Genes &amp; development · 2026-08-26 | 被引 5(1.248/月)</description>
+  </item>
+  <item>
+    <title>[🔥 Hotspot] Distinct labeling of host and viral genomes highlights redistribution of nuclear proteins during HSV-1 infection</title>
+    <link>https://doi.org/10.64898/2026.10.30.763179</link>
+    <guid isPermaLink="false">10.64898/2026.10.30.763179</guid>
+    <pubDate>Sat, 31 Oct 2026 08:00:00 +0000</pubDate>
+    <category>类器官 / 碱基与先导编辑工具</category>
+    <description>相关性 0.37 · medium · 类器官 / 碱基与先导编辑工具 | bioRxiv · 2026-10-31 | 🕳️ Gap 原句:“While proteins associated with HSV-1 genomes have been identified, changes in proteins associated with the host genome during infection remain poorly understood.”</description>
   </item>
   <item>
     <title>[🔥 Hotspot] MicroRNA ‐mediated regulation of a trehalose transporter gene involved in heat resistance in the bird cherry‐oat aphid, Rhopalosiphum padi</title>
@@ -404,7 +412,7 @@
     <guid isPermaLink="false">10.1002/wrna.70036</guid>
     <pubDate>Thu, 01 Jan 2026 08:00:00 +0000</pubDate>
     <category>ZSWIM8 / TDMD 靶标导向 miRNA 降解</category>
-    <description>相关性 0.84 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Wiley interdisciplinary reviews. RNA · 2026-01-01 | 被引 1(0.085/月) | 🕳️ Gap 原句:“From these insights, critical unresolved questions are delineated, such as identifying nucleases responsible for degrading TDMD-liberated miRNAs and elucidating compartment-specific degradation mechanisms in physiological contexts like the gut lumen and circulation.”</description>
+    <description>相关性 0.83 · high · ZSWIM8 / TDMD 靶标导向 miRNA 降解 | Wiley interdisciplinary reviews. RNA · 2026-01-01 | 被引 1(0.085/月) | 🕳️ Gap 原句:“From these insights, critical unresolved questions are delineated, such as identifying nucleases responsible for degrading TDMD-liberated miRNAs and elucidating compartment-specific degradation mechanisms in physiological contexts like the gut lumen and circulation.”</description>
   </item>
   <item>
     <title>[🕳️ Gap] Placenta-derived small extracellular vesicles transfer miR-520d-5p to mediate pancreatic β-cell injury in gestational diabetes mellitus by targeting SIRT1.</title>
@@ -477,13 +485,5 @@
     <pubDate>Fri, 04 Sep 2026 08:00:00 +0000</pubDate>
     <category>代谢重编程:乳酸 / 乳酰化 / 胆固醇</category>
     <description>相关性 0.80 · high · 代谢重编程:乳酸 / 乳酰化 / 胆固醇 | Fitoterapia · 2026-09-04 | 被引 0(0.0/月) | ❓ 作者提出的问题:“Future studies should prioritize mechanistic investigations, standardized nanoparticle formulations, and well-designed clinical trials to validate miRNA-targeted herbal nanomedicine as a precision therapeutic strategy for hypercholesterolemia and associated cardiovascular disorders.”</description>
-  </item>
-  <item>
-    <title>[❓ Question] Mitochondrial Hijacking and MicroRNA Crosstalk: Cancer Stem Cell-Mediated Immune Evasion and Metabolic Plasticity in the Tumor Microenvironment.</title>
-    <link>https://europepmc.org/articles/PMC13204539</link>
-    <guid isPermaLink="false">10.3390/cancers18101611</guid>
-    <pubDate>Fri, 15 May 2026 08:00:00 +0000</pubDate>
-    <category>miR-29 / 纤维化与器官重塑</category>
-    <description>相关性 0.79 · high · miR-29 / 纤维化与器官重塑 | Cancers · 2026-05-15 | 被引 0(0.0/月) | ❓ 作者提出的问题:“In parallel, mitochondria-associated proteins such as TSGA10 may also contribute to CSC-driven immunometabolism regulation and deserve further investigation.”</description>
   </item>
 </channel></rss>
